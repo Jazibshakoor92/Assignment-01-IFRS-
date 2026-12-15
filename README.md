@@ -14,10 +14,12 @@ Three deliverables on the move from IAS 1 to IFRS 18, built around Saher Distrib
 
 ## Final deliverables
 
-- `final/Saher_IFRS18_CFO_Paper.docx` — CFO paper (2,563 body words)
-- `final/Saher_IFRS18_Implementation_Manual.docx` — finance-team manual (3,360 body words)
+- `final/Saher_IFRS18_CFO_Paper.docx` — CFO paper (2,958 body words)
+- `final/Saher_IFRS18_Implementation_Manual.docx` — finance-team manual (3,722 body words)
 - `final/Saher_IFRS18_Template.xlsx` — restatement template (formula-driven, built-in checks)
 - `final/Saher_IFRS18_Audit_Committee.pptx` — 16-slide Audit Committee deck with speaker notes
+
+Independent review: `grading/independent-review-round-1.md`, `grading/independent-review-round-2.md`.
 
 Grading history: `grading/paper-round-*.md`, `grading/manual-round-*.md`, `grading/deck-round-*.md`, `grading/final-format-check.md`.
 

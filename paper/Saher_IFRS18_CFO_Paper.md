@@ -29,6 +29,7 @@ IFRS 18 *Presentation and Disclosure in Financial Statements* replaces IAS 1 (IF
 3. **Covenant headroom falls by about a third.** We remain compliant, but EBITDA could fall only 16.5% before a breach, against 23.5% today.
 4. **Investor measures become audited.** Adjusted profit after tax becomes a management-defined performance measure (MPM) with a reconciliation and tax effect in the notes (IFRS 18.117, 122–123).
 5. **Operating cash flow rises by Rs 220 million** with no change in cash, because interest paid moves to financing and interest and dividends received move to investing (IAS 7.34A).
+6. **One Pakistan-specific point is open.** Any part of the tax charge that ICAP guidance treats as a levy cannot sit in the income taxes category under IFRS 18 and would probably reduce operating profit (section 5.5).
 
 **Decisions requested from the CFO:** adopt on the mandatory date; redefine EBITDA on the IFRS 18 basis; open covenant discussions with the lender now; decide the future of Adjusted profit after tax; approve the plan in section 9.
 
@@ -40,7 +41,7 @@ IAS 1 told companies what to include in financial statements but left the statem
 - **Discipline over company-specific measures.** MPMs used in public communications must be explained and reconciled in a single note within the financial statements, which brings them inside the audit (IFRS 18.117, 122–123).
 - **Better grouping of information.** Stronger aggregation and disaggregation principles (IFRS 18.41), limits on uninformative "other" labels (IFRS 18.B25–B26), and a note on specified expenses by nature for companies that present by function (IFRS 18.83).
 
-IFRS 18 applies to annual reporting periods beginning on or after 1 January 2027. Earlier application is permitted but must be disclosed (IFRS 18.C1). It is applied retrospectively under IAS 8 (IFRS 18.C2) and supersedes IAS 1 (IFRS 18.C8). Consequential amendments to IAS 7 and IAS 33 take effect at the same time (IAS 7.64; IAS 33.74F), and IAS 34 is amended so that MPM disclosures also appear in interim reports (IAS 34.16A(m)).
+IFRS 18 applies to annual reporting periods beginning on or after 1 January 2027. Earlier application is permitted but must be disclosed (IFRS 18.C1). It is applied retrospectively under IAS 8, which IFRS 18 renames *Basis of Preparation of Financial Statements* (IFRS 18.C2) and supersedes IAS 1 (IFRS 18.C8). Consequential amendments to IAS 7 and IAS 33 take effect at the same time (IAS 7.64; IAS 33.74F), and IAS 34 is amended so that MPM disclosures also appear in interim reports (IAS 34.16A(m)).
 
 ## 3. Pakistan adoption status
 
@@ -92,11 +93,17 @@ Saher may continue presenting expenses by function (IFRS 18.78). In return it mu
 - describe in words what is in each function line (IFRS 18.82(b));
 - disclose in a single note the totals of depreciation (280), amortisation (20), employee benefits (1,150), impairment losses (nil) and inventory write-downs (45), and how much of each sits in cost of sales, distribution costs and administrative expenses (IFRS 18.83).
 
-Saher knows the totals today, but not reliably the split by function line, so the general ledger needs that tagging. The implementation manual sets out the note in illustrative form.
+Saher knows the totals today, but not reliably the split by function line, so the general ledger needs that tagging. One judgement also affects the totals: WPPF is a statutory profit-sharing scheme for workers and is arguably an IAS 19 employee benefit. If Saher concludes it is, the WPPF part of the 70 charge must be added to the employee benefits total and shown against its own line (IFRS 18.83(a)(iii), 83(b)(i)). The implementation manual sets out the note in illustrative form.
 
 ### 5.4 Labels
 
 "Other income" and "other expenses" will not survive in their current form. IFRS 18 permits "other" only when no more informative label exists, and then requires precise labels such as "other operating expenses" (IFRS 18.B25–B26). Saher's current other income mixes operating and investing items and must be split anyway.
+
+### 5.5 Taxes that are not income taxes: a Pakistan-specific point
+
+The income taxes category holds only tax within the scope of IAS 12 (IFRS 18.67). The IFRS Interpretations Committee has confirmed that other taxes cannot be presented in that category or in the income tax line (IFRS IC, 2026). This matters in Pakistan, because ICAP's guidance treats final taxes, and the part of minimum tax that exceeds normal tax, as levies outside IAS 12, shown above profit before income tax (ICAP ASB, 2024, paras B3, D1–D2, E3). A levy is not investing or financing income or expense, so under the residual rule it would probably fall into operating profit (IFRS 18.52), reducing EBITDA and covenant cover.
+
+For Saher the exposure looks small but needs confirming. Minimum tax at 1.25% of turnover would be about 225, well below the 450 charge (PwC, 2026), so a minimum-tax levy is unlikely. Final tax on the 40 of dividend income is the more likely levy. The case presents the whole 450 as income tax, and this paper keeps that treatment. The IASB is also considering an amendment for taxes that directly substitute for income taxes, with an exposure draft targeted for late 2026 (IASB, 2026, paras 13, 15), so the answer could change before FY2028.
 
 ## 6. Management-defined performance measures
 
@@ -143,20 +150,20 @@ Net cash flow is unchanged; investing cash flow rises by 175 and financing cash 
 | Other operating income (note a) | | 130 | 130 | Operating (IFRS 18.B48, B25–B26) |
 | Other expenses | (95) | 95 | – | Split below |
 | Workers' Profit Participation Fund and Workers' Welfare Fund | | (70) | (70) | Operating (IFRS 18.52) |
-| Exchange loss on foreign supplier payable | | (25) | (25) | Operating (IFRS 18.B65) |
+| Other operating expenses (note b) | | (25) | (25) | Operating (IFRS 18.B65, B26) |
 | **Operating profit** | **1,845** | **(180)** | **1,665** | IFRS 18.69(a), 70 |
-| Profit on bank deposits and T-bills (effective interest method) | | 140 | 140 | Investing (IFRS 18.53(b)–(c), 75(b)(i)) |
-| Dividend income from listed shares | | 40 | 40 | Investing (IFRS 18.53(c), B46) |
+| Interest income (effective interest method) | | 140 | 140 | Investing (IFRS 18.53(b)–(c), 75(b)(i)) |
+| Dividend income | | 40 | 40 | Investing (IFRS 18.53(c), B46) |
 | Share of profit of associate | 75 | | 75 | Investing (IFRS 18.53(a), 75(a)(iii)) |
 | **Profit before financing and income taxes** | – | | **1,920** | IFRS 18.69(b), 71 |
-| Interest on running finance and term loan | | (350) | (350) | Financing (IFRS 18.60, B52) |
+| Interest on borrowings | | (350) | (350) | Financing (IFRS 18.60, B52) |
 | Interest on lease liabilities | | (60) | (60) | Financing (IFRS 18.61, B54(c)) |
 | Finance costs | (410) | 410 | – | Split above |
 | **Profit before taxation** | **1,510** | | **1,510** | Not an MPM (IFRS 18.118(e)) |
-| Taxation | (450) | | (450) | Income taxes (IFRS 18.67) |
+| Income tax expense (IAS 1 label: taxation) | (450) | | (450) | Income taxes (IFRS 18.67, 75(a)(iv)) |
 | **Profit for the year** | **1,060** | | **1,060** | IFRS 18.69(c), 72 |
 
-Note a: scrap sales 100 and gain on disposal of delivery vehicles 30, disclosed in the notes so that the "other" label is explained (IFRS 18.B26).
+Note a: scrap sales 100 and gain on disposal of delivery vehicles 30. Note b: exchange loss on the foreign supplier payable 25. Both are disclosed in the notes so that the "other" labels are explained (IFRS 18.B26). Interest income is profit on bank deposits and T-bills; interest on borrowings is on the running finance and term loan. These line labels are the same in the implementation manual and the Excel template.
 
 This table is also the shape of the line-by-line reconciliation required for the comparative year (IFRS 18.C3).
 
@@ -200,7 +207,7 @@ The cleanest outcome is an amendment that defines covenant EBITDA on the IFRS 18
 | Add: tax effect at 29% statutory rate (assumed) | 8.7 |
 | **Adjusted profit after tax** | **1,038.7** |
 
-The 29% rate is an assumption for illustration; Saher must choose and disclose one of the B141 methods (statutory rate, pro-rata allocation of actual tax, or another more appropriate method) (IFRS 18.123(e), B141). There are no non-controlling interests, so that effect is nil.
+The 29% rate is an assumption for illustration. Saher's income is above the Rs 500 million super tax threshold, so if super tax (8%) is treated as part of the statutory rate, the rate is 37%, the tax effect 11.1 and Adjusted profit after tax 1,041.1 (PwC, 2026). Saher must choose and disclose one of the B141 methods (statutory rate, pro-rata allocation of actual tax, or another more appropriate method) (IFRS 18.123(e), B141). There are no non-controlling interests, so that effect is nil.
 
 ### 8.5 Investor briefings
 
@@ -222,6 +229,7 @@ Three consequences follow.
 | 6 | Change the chart of accounts and reporting packs so that FY2027 data captures: category tags for every income and expense account; depreciation, amortisation, employee benefits and write-downs by function line; and interest and dividend cash flows separately. | Financial Controller | Before the March 2027 quarter close |
 | 7 | Run a parallel IFRS 18 close for the quarters ended 30 September 2026, 31 December 2026 and 31 March 2027, so that the C5 reconciliations are ready before the first IFRS 18 quarter. | Financial Controller | 30 June 2027 |
 | 8 | Brief the Audit Committee on IFRS 18 and this plan; train finance, treasury and investor-relations staff using the implementation manual; include an IFRS 18 impact note in the FY2027 annual report. | CFO | Audit Committee: Q3 FY2027 meeting; training: 30 June 2027; impact note: FY2027 annual report |
+| 9 | Ask the tax team to confirm whether any part of the 450 tax charge is a levy under ICAP guidance (final tax on dividends, minimum tax), and which rate to use for the B141 tax effect. Track the IASB's project on taxes that are not income taxes. | Head of Tax | 31 March 2027 |
 
 The key risk is not technical difficulty. It is timing: the comparative year is already running, and the covenant and investor messages need to be settled with outsiders before the numbers are published.
 
@@ -232,6 +240,11 @@ The key risk is not technical difficulty. It is timing: the comparative year is 
 - IASB (2024) "New IFRS Accounting Standard will aid investor analysis of companies' financial performance", news release, 9 April 2024, ifrs.org.
 - IFRS Foundation (2024) *Jurisdictional profile: Pakistan*, last updated 11 July 2024, ifrs.org, pp. 1, 4, 8–9.
 - ICAP (2025) *Reports of the Boards 2025: Report of the Accounting Standards Board*. Karachi: Institute of Chartered Accountants of Pakistan, pp. 162–163.
+- ICAP Accounting Standards Board (2024) *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, May 2024, paras B3, C1, D1–D2, E3 and Examples 1–2, icap.net.pk.
+- IFRS Interpretations Committee (2026) Agenda decision on presenting taxes or other charges that are not income taxes within the scope of IAS 12 under IFRS 18, finalised March 2026 (tentative decision published for comment to 6 February 2026), ifrs.org.
+- IASB (2026) Staff paper AP12A, *Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12 (IFRS 18): cover paper*, IASB meeting July 2026, paras 6–8, 13, 15, ifrs.org.
+- KPMG Pakistan (2026) *MESAC Accounting Newsletter Q4 2025*, p. 12 (corroborates S.R.O. 2444(I)/2025).
+- PwC (2026) *Worldwide Tax Summaries: Pakistan, Corporate – Taxes on corporate income*, last reviewed 24 August 2026, taxsummaries.pwc.com (corporate rate 29%; super tax 8% above Rs 500 million; minimum tax 1.25% of turnover).
 - ICAP (n.d.) "IFRS / IAS adoption status and IFRIC status", web page headed "As on 31 July 2024", temp.icap.org.pk/standards/ifrsadoption, accessed 15 December 2026.
 - SECP (2025) *Notification S.R.O. 2444(I)/2025*, Islamabad, 12 December 2025, File No. SMD/PRDD/Comp/(108)/2023, p. 1, secp.gov.pk.
 - SECP (2014) *Notification S.R.O. 633(I)/2014*, 10 July 2014 (referred to in S.R.O. 2444(I)/2025; not separately read).
@@ -246,3 +259,6 @@ The key risk is not technical difficulty. It is timing: the comparative year is 
 6. The 29% tax rate used for the Adjusted PAT tax effect is an illustrative assumption, not Saher's actual rate on the vehicle disposal gain.
 7. The split of specified expenses by function line is not in the case facts and must come from Saher's ledger.
 8. The maturity profile of Saher's T-bills (cash equivalent or investment) is not known; both routes lead to the investing category.
+9. The ICAP levy guidance, the IFRS Interpretations Committee agenda decision and the IASB staff paper were read through a summarising tool; the final wording of the agenda decision was not read in full. Whether any part of Saher's 450 tax charge is a levy is not in the case facts.
+10. Pakistani tax rates (29% corporate rate, 8% super tax, 1.25% minimum tax) come from a secondary source (PwC), not the Income Tax Ordinance 2001 itself.
+11. Treating WPPF as an IAS 19 employee benefit is a reviewer's judgement, not a requirement read in a primary source.
