@@ -92,7 +92,7 @@ When the ledger team opens a new income or expense account, the preparer complet
 3. Does it arise on cash, bank deposits, T-bills, listed shares, the associate, or another asset that earns a return on its own? If yes, investing.
 4. Otherwise, operating.
 
-Three worked examples. A bank charge for maintaining the running finance facility is an incremental cost of a borrowing, so it is financing (IFRS 18.60(b)). A fair value loss on listed shares is investing (IFRS 18.B47(f)). An impairment of a trade receivable is operating, because receivables from selling goods do not earn a return on their own (IFRS 18.B48(b)). Record every new judgement in the policy paper so that the same answer is given next time.
+Three worked examples. An arrangement fee paid to the bank to set up a new term loan is an incremental cost of issuing the liability, so it is financing (IFRS 18.60(b)). An ongoing account-maintenance charge is not an issue or extinguishment cost; take it to the policy paper rather than assume financing. A fair value loss on listed shares is investing (IFRS 18.B47(f)). An impairment of a trade receivable is operating, because receivables from selling goods do not earn a return on their own (IFRS 18.B48(b)). Record every new judgement in the policy paper so that the same answer is given next time.
 
 ## 4. Line-item mapping
 
@@ -251,7 +251,7 @@ Also state that no line item outside the operating category includes these expen
 **Which measures are MPMs?** Apply the test in IFRS 18.117 to every subtotal Saher uses outside the financial statements, including results announcements, investor presentations and the directors' report. Follow this procedure each quarter:
 
 1. Collect every external document published in the period: the PSX announcement, the investor presentation, the directors' report and any analyst call script.
-2. List every number in those documents that is a subtotal of income and expenses. Ratios built on a subtotal count too, because the subtotal itself is used.
+2. List every number in those documents that is a subtotal of income and expenses. As a matter of Saher policy, also list subtotals that appear only inside a ratio (for example, EBITDA margin), so that the underlying subtotal is assessed.
 3. Remove anything that is an IFRS total or subtotal, or is listed in IFRS 18.118, such as gross profit or operating profit before depreciation, amortisation and IAS 36 impairments.
 4. Treat everything left as an MPM, unless the CFO approves a documented rebuttal based on reasonable and supportable information (IFRS 18.119–120).
 5. Confirm each MPM appears in the MPM note with all the information in IFRS 18.123, and that the investor materials use the same label and amount.
