@@ -9,7 +9,7 @@
 
 ## Pass/fail checks
 
-All seven pass (2,559 body words; 51 citations, all verified; figures re-footed).
+All seven pass (2,563 body words; 51 citations, all verified; figures re-footed).
 
 ## Graded areas
 
