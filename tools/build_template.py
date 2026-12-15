@@ -324,6 +324,48 @@ for lab in QL:
         c.font = BOLD if lab in ("OP", "PBFIT", "PBT", "PROFIT") else BLACK
         if lab in ("OP", "PBFIT", "PBT", "PROFIT"):
             c.border = TOP
+# Reconciliation block (IFRS 18.C5): IAS 1 amount, reclassification, IFRS 18 amount, per period
+RB = 28
+ws.cell(row=RB - 1, column=2, value="Line-by-line reconciliation for each period (IFRS 18.C3 / C5)").font = BOLD
+recon_lines = [l for l, c in LINES if c is not None]
+blocks = [("IAS 1 (as previously presented)", "C"), ("Reclassification", None), ("IFRS 18 (restated)", "D")]
+r0 = RB
+for bt, mapcol in blocks:
+    ws.cell(row=r0, column=2, value=bt).font = HDR
+    ws.cell(row=r0, column=2).fill = HDR_FILL
+    for p in range(len(PERIODS)):
+        hc = ws.cell(row=r0, column=3 + p, value=PERIODS[p])
+        hc.font = HDR
+        hc.fill = HDR_FILL
+    start = r0 + 1
+    for k, lab in enumerate(recon_lines):
+        rr = start + k
+        ws.cell(row=rr, column=2, value=lab).font = BLACK
+        for p in range(len(PERIODS)):
+            col = chr(ord("C") + p)
+            src = chr(ord("D") + p)
+            rng = f"Input_IAS1!${src}${FIRST}:${src}${LAST}"
+            if mapcol:
+                f = f'=SUMIFS({rng},Mapping!${mapcol}${FIRST}:${mapcol}${LAST},"{lab}")'
+            else:
+                ias_r = RB + 1 + k
+                ifrs_r = RB + 2 * (len(recon_lines) + 3) + 1 + k
+                f = f"={col}{ifrs_r}-{col}{ias_r}"
+            c = ws[f"{col}{rr}"]
+            c.value = f
+            c.number_format = NUM
+            c.font = BLACK
+    tr = start + len(recon_lines)
+    ws.cell(row=tr, column=2, value="Total (profit for the period; reclassification must be nil)").font = BOLD
+    for p in range(len(PERIODS)):
+        col = chr(ord("C") + p)
+        c = ws[f"{col}{tr}"]
+        c.value = f"=SUM({col}{start}:{col}{tr - 1})"
+        c.number_format = NUM
+        c.font = BOLD
+        c.border = TOP
+    r0 = tr + 2
+Q_RECLASS_TOTAL = RB + 2 * len(recon_lines) + 4
 ws.freeze_panes = "C5"
 
 # ---------------------------------------------------------------- Specified_Expenses
@@ -359,7 +401,7 @@ ws["A14"].font = Font(name=F, italic=True)
 
 # ---------------------------------------------------------------- MPM_EBITDA
 ws = wb.create_sheet("MPM_EBITDA")
-title(ws, "EBITDA and Adjusted profit after tax (IFRS 18.117-123, B141)", "FY2026 worked example.")
+title(ws, "EBITDA and Adjusted profit after tax (IFRS 18.117-123, B141)", "Uses the period chosen in Restatement!C4; D&A from Specified_Expenses (annual FY2026 totals: replace for other periods).")
 ws.column_dimensions["A"].width = 58
 ws.column_dimensions["B"].width = 16
 ws.column_dimensions["C"].width = 60
@@ -369,7 +411,7 @@ items = [
     (5, "Depreciation", "=Specified_Expenses!F5", "Link: Specified_Expenses"),
     (6, "Amortisation", "=Specified_Expenses!F6", "Link: Specified_Expenses"),
     (7, "IAS 36 impairment losses in operating profit", "=Specified_Expenses!F8", "Must be added back for IFRS 18.118(b)"),
-    (8, "Gain on disposal of delivery vehicles", f'=SUMIFS(Input_IAS1!$D${FIRST}:$D${LAST},Mapping!$B${FIRST}:$B${LAST},"Gain on disposal of delivery vehicles")', "Link: Input_IAS1, FY2026"),
+    (8, "Gain on disposal of delivery vehicles", f'=SUMIFS({AMT.replace("$D$4","Restatement!$D$4")},Mapping!$B${FIRST}:$B${LAST},"Gain on disposal of delivery vehicles")', "Link: Input_IAS1, period chosen in Restatement!C4"),
     (9, "Tax rate applied to reconciling item (B141 method)", 0.29, "ASSUMPTION: illustrative statutory rate; tax team to confirm"),
     (10, "Non-controlling interest share", 0, "Saher has no NCI"),
     (12, "EBITDA", None, None),
@@ -441,7 +483,7 @@ ws["A18"].font = Font(name=F, italic=True)
 
 # ---------------------------------------------------------------- Cash_Flow
 ws = wb.create_sheet("Cash_Flow")
-title(ws, "Cash flow statement changes (IAS 7.18(b), 33A, 34A)", "W and T are the same under both methods; enter from the ledger.")
+title(ws, "Cash flow statement changes (IAS 7.18(b), 33A, 34A)", "Profit figures follow Restatement!C4; cash inputs below are FY2026 case facts. W and T are the same under both methods.")
 ws.column_dimensions["A"].width = 52
 for col in "BCD":
     ws.column_dimensions[col].width = 18
@@ -521,6 +563,7 @@ checks = [
     ("Profit for the period unchanged (IAS 1 vs IFRS 18)", f'=IF(ROUND(Restatement!C{pos["PROFIT"]}-Restatement!E{pos["PROFIT"]},2)=0,"OK","ERROR")'),
     ("IAS 1 operating profit agrees to published", f'=IF(COUNT(INDEX(Input_IAS1!$D${PUB_OP}:$J${PUB_OP},1,Restatement!$D$4))=0,"n/a",IF(ROUND(Restatement!C{pos["OP"]}-INDEX(Input_IAS1!$D${PUB_OP}:$J${PUB_OP},1,Restatement!$D$4),2)=0,"OK","ERROR"))'),
     ("IAS 1 profit before tax agrees to published", f'=IF(COUNT(INDEX(Input_IAS1!$D${PUB_PBT}:$J${PUB_PBT},1,Restatement!$D$4))=0,"n/a",IF(ROUND(Restatement!C{pos["PBT"]}-INDEX(Input_IAS1!$D${PUB_PBT}:$J${PUB_PBT},1,Restatement!$D$4),2)=0,"OK","ERROR"))'),
+    ("Quarterly: reclassification totals nil for every period", f'=IF(SUMPRODUCT(ABS(Quarterly!C{Q_RECLASS_TOTAL}:I{Q_RECLASS_TOTAL}))=0,"OK","ERROR")'),
     ("Specified expenses: split equals ledger totals", '=IF(SUMPRODUCT(ABS(Specified_Expenses!G5:G9))=0,"OK","ERROR")'),
     ("Cash flow: net change in cash is nil", '=IF(ROUND(Cash_Flow!B30,2)=0,"OK","ERROR")'),
     ("Cash flow: operating cash flow difference equals interest/dividend reclassification", '=IF(ROUND(Cash_Flow!B27-(Cash_Flow!B5-Cash_Flow!B6-Cash_Flow!B7),2)=0,"OK","ERROR")'),

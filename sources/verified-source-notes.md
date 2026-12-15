@@ -59,8 +59,10 @@ This file records what was checked, where, and how. All three deliverables cite 
 | B48 | Property, plant and equipment and operating receivables do not generate an independent return. |
 | B51–B52 | Loans and similar debt are liabilities from transactions involving only the raising of finance; interest on them goes to financing. |
 | B53(c), B54(c) | Lease liabilities are 59(b) liabilities; interest expense on lease liabilities is classified in financing. |
+| B55 | Expenses for consuming purchased goods or services, current service cost and contingent-consideration remeasurements are operating, not financing. |
 | B65 | Foreign exchange differences go to the same category as the income and expenses of the item that gave rise to them. |
 | B66 | Examples: FX on an operating receivable goes to operating; FX on a borrowing goes to financing. |
+| B67 | An FX difference on a transaction with both operating and financing elements is classified by judgement in one category; it is not allocated between categories. |
 | B84 | Amounts in the para 83 note need not equal the expense for the period; if they include capitalised amounts, explain that and identify the assets. |
 | B141 | Tax effect of MPM reconciling items: statutory rate, reasonable pro-rata allocation, or another more appropriate method. |
 | C1 | Effective for annual reporting periods beginning on or after 1 January 2027; earlier application permitted, with disclosure. |

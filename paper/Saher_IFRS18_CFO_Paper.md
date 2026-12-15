@@ -220,7 +220,7 @@ Three consequences follow.
 | 5 | Decide whether to keep Adjusted profit after tax. Given that vehicle disposals recur, the recommended default is to stop publishing it. If kept, choose the B141 tax method, write a description that passes IFRS 18.123, and agree audit scope. | CFO | 30 June 2027 |
 | 6 | Change the chart of accounts and reporting packs so that FY2027 data captures: category tags for every income and expense account; depreciation, amortisation, employee benefits and write-downs by function line; and interest and dividend cash flows separately. | Financial Controller | Before the March 2027 quarter close |
 | 7 | Run a parallel IFRS 18 close for the quarters ended 30 September 2026, 31 December 2026 and 31 March 2027, so that the C5 reconciliations are ready before the first IFRS 18 quarter. | Financial Controller | 30 June 2027 |
-| 8 | Brief the Audit Committee, include an IFRS 18 impact note in the FY2027 annual report, and train the finance team using the implementation manual. | CFO | Audit Committee meeting, Q3 FY2027 |
+| 8 | Brief the Audit Committee on IFRS 18 and this plan; train finance, treasury and investor-relations staff using the implementation manual; include an IFRS 18 impact note in the FY2027 annual report. | CFO | Audit Committee: Q3 FY2027 meeting; training: 30 June 2027; impact note: FY2027 annual report |
 
 The key risk is not technical difficulty. It is timing: the comparative year is already running, and the covenant and investor messages need to be settled with outsiders before the numbers are published.
 

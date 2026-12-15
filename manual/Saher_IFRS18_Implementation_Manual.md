@@ -30,7 +30,7 @@ Where the manual says "judgement", the decision belongs in the classification po
 
 ### 2.1 Key dates
 
-IFRS 18 applies to annual periods beginning on or after 1 January 2027 (IFRS 18.C1), and SECP has notified it for the same periods (S.R.O. 2444(I)/2025, p. 1). Saher's first such period is the year ending 30 June 2028. IFRS 18 is applied retrospectively (IFRS 18.C2), so the year ending 30 June 2027 is restated as the comparative. Saher will not early adopt (CFO paper, recommendation 1).
+IFRS 18 applies to annual periods beginning on or after 1 January 2027 (IFRS 18.C1), and SECP has notified it for the same periods (S.R.O. 2444(I)/2025, p. 1). Saher's first such period is the year ending 30 June 2028. IFRS 18 is applied retrospectively (IFRS 18.C2), so the year ending 30 June 2027 is restated as the comparative. Saher will not early adopt (CFO paper, recommendation 1). The standard reached Saher through the normal Pakistani route: ICAP's Accounting Standards Board and Council recommended it, and SECP notified it (ICAP, 2025, pp. 162–163; IFRS Foundation, 2024, pp. 8–9).
 
 | Period | Reported under | What happens to it |
 |---|---|---|
@@ -52,7 +52,9 @@ IFRS 18 applies to annual periods beginning on or after 1 January 2027 (IFRS 18.
 | By 31 Mar 2027 | Policy | Classification policy paper agreed with the external auditor | Head of Financial Reporting |
 | By 31 Mar 2027 | Lender | Letter to the lender on covenant definitions | Treasurer |
 | Mar – Apr 2027 | Dry runs | Restate Q1 and H1 FY2027 in the template; first parallel close for 9M FY2027 | Reporting team |
+| Q3 FY2027 (Jan – Mar 2027) | Governance | Audit Committee briefed on IFRS 18 and the plan | CFO |
 | Apr 2027 | Investors | EBITDA bridge (2,145 to 1,965 on FY2026 figures) presented at the Q3 FY2027 briefing | CFO and Investor Relations |
+| By 30 Jun 2027 | People | Finance, treasury and investor-relations staff trained using this manual | Head of Financial Reporting |
 | Jul – Sep 2027 | Comparative year | FY2027 closed under IAS 1, then restated in full; FY2027 annual report explains the expected impact of IFRS 18 | Reporting team |
 | By 30 Sep 2027 | Governance | Audit Committee reviews the FY2027 restatement and draft Q1 FY2028 format | CFO |
 | Oct 2027 | First IFRS 18 quarter | Q1 FY2028 condensed interim report with C4 headings, C5 reconciliation and MPM note | Reporting team |
@@ -66,7 +68,7 @@ Before classifying anything, record whether Saher invests in assets or provides 
 
 ### 3.2 Step 2: apply the categories in this order
 
-Work down the list. The first category that fits is the answer.
+The operating category is defined by exclusion: it holds everything that is not investing, financing, income taxes or discontinued operations (IFRS 18.52). So the practical method is to test the four specific categories first and let everything else fall into operating. Work down the list; the first category that fits is the answer.
 
 1. **Discontinued operations.** Income and expenses from discontinued operations (IFRS 18.47(e), 68). Saher has none.
 2. **Income taxes.** Only tax expense or income within the scope of IAS 12 (IFRS 18.67). Workers' Profit Participation Fund (WPPF) and Workers' Welfare Fund (WWF) are not IAS 12 income taxes, so they are not here.
@@ -79,6 +81,18 @@ Work down the list. The first category that fits is the answer.
 - **Foreign exchange differences** go in the same category as the item that caused them (IFRS 18.B65). The exchange loss on the amount owed to a foreign supplier is operating, because the payable arises from buying goods (IFRS 18.B66(a), B53(a)).
 - **Labels.** Use "other" only when no more informative label exists; if you must, make it precise (for example, "other operating income") and explain large amounts in a note (IFRS 18.B25–B26).
 - **Required line items.** Present separately interest revenue calculated using the effective interest method and the share of profit of associates accounted for using the equity method (IFRS 18.75(a)(iii), 75(b)(i)).
+- **Payables on extended credit.** If a foreign supplier ever grants extended credit with an interest element, the interest goes to financing (IFRS 18.B54(a)) while the purchase cost stays operating (IFRS 18.B55(a)). The exchange difference is then allocated by judgement to one category, not split between them (IFRS 18.B67). Saher's current supplier payable has no interest element, so its exchange loss is entirely operating.
+
+### 3.4 Classifying a new account
+
+When the ledger team opens a new income or expense account, the preparer completes the category tag before the account can be posted to. Ask four questions in order:
+
+1. Is it tax within IAS 12? If yes, income taxes. If it is a levy or a contribution calculated on profit but not an income tax, such as WPPF or WWF, it is not.
+2. Does it arise on a borrowing or on a lease liability, or on another liability for which Saher identifies interest? If it is interest or an interest-rate effect, financing.
+3. Does it arise on cash, bank deposits, T-bills, listed shares, the associate, or another asset that earns a return on its own? If yes, investing.
+4. Otherwise, operating.
+
+Three worked examples. A bank charge for maintaining the running finance facility is an incremental cost of a borrowing, so it is financing (IFRS 18.60(b)). A fair value loss on listed shares is investing (IFRS 18.B47(f)). An impairment of a trade receivable is operating, because receivables from selling goods do not earn a return on their own (IFRS 18.B48(b)). Record every new judgement in the policy paper so that the same answer is given next time.
 
 ## 4. Line-item mapping
 
@@ -199,6 +213,15 @@ In the FY2028 annual report this table, prepared for FY2027, is the reconciliati
 
 If profit before taxation or profit for the year moves, stop and find the error before going on.
 
+### 5.5 Common errors to avoid
+
+- **Moving the associate but not the line.** The share of profit of the associate must sit in the investing category, above the financing lines, and it must still be a separate line item (IFRS 18.75(a)(iii)). Leaving it below financing breaks the profit before financing and income taxes subtotal.
+- **Leaving lease interest in operating.** Lease interest is financing even though leases are not borrowings (IFRS 18.B54(c)). Depreciation of right-of-use assets stays operating.
+- **Splitting an exchange difference.** Each exchange difference goes to one category (IFRS 18.B65, B67).
+- **Netting.** Do not net interest income against interest expense to show a single "net finance cost". They now sit in different categories.
+- **Changing the IAS 1 comparative.** The IAS 1 column of the reconciliation must equal what was published. If you find an error in the published figures, that is an IAS 8 matter to raise with the Head of Financial Reporting, not something to absorb in the reclassification column.
+- **Forgetting the label rule.** Do not carry "other income" across as a label. Each "other" line must be labelled precisely and explained (IFRS 18.B25–B26).
+
 ## 6. New disclosures
 
 ### 6.1 Description of expenses in each function line (IFRS 18.82(b))
@@ -225,7 +248,13 @@ Also state that no line item outside the operating category includes these expen
 
 ### 6.3 Management-defined performance measures (IFRS 18.117–124)
 
-**Which measures are MPMs?** Apply the test in IFRS 18.117 to every subtotal Saher uses outside the financial statements, including results announcements, investor presentations and the directors' report.
+**Which measures are MPMs?** Apply the test in IFRS 18.117 to every subtotal Saher uses outside the financial statements, including results announcements, investor presentations and the directors' report. Follow this procedure each quarter:
+
+1. Collect every external document published in the period: the PSX announcement, the investor presentation, the directors' report and any analyst call script.
+2. List every number in those documents that is a subtotal of income and expenses. Ratios built on a subtotal count too, because the subtotal itself is used.
+3. Remove anything that is an IFRS total or subtotal, or is listed in IFRS 18.118, such as gross profit or operating profit before depreciation, amortisation and IAS 36 impairments.
+4. Treat everything left as an MPM, unless the CFO approves a documented rebuttal based on reasonable and supportable information (IFRS 18.119–120).
+5. Confirm each MPM appears in the MPM note with all the information in IFRS 18.123, and that the investor materials use the same label and amount.
 
 | Measure | Definition | MPM? | Reason |
 |---|---|---|---|
@@ -247,6 +276,8 @@ Also state that no line item outside the operating category includes these expen
 | **Adjusted profit after tax** | **1,038.7** | | |
 
 The tax effect is calculated at the statutory rate of 29% applicable to the gain (IFRS 18.123(d)–(e), B141(a)). *The 29% rate is an illustrative assumption; replace it with the rate the tax team confirms.*
+
+If Saher reports any additional per-share amount based on an MPM, such as adjusted earnings per share, it may appear only in the notes and must carry the same MPM disclosures (IAS 33.73B–73C).
 
 **Warning.** Vehicle disposals recur every year in a fleet business. IFRS 18 requires a label and description that do not mislead (IFRS 18.123). The CFO paper recommends stopping this measure unless a convincing rationale is agreed. If it is stopped or changed, disclose the change, the reasons and restated comparatives (IFRS 18.124).
 
@@ -292,7 +323,15 @@ The two columns differ by exactly 220, the net of interest paid (395), interest 
 | Financing | Interest paid in | (395) |
 | Net change in cash | | nil |
 
-### 7.4 Data you need
+### 7.4 How to prepare the statement
+
+1. Start the operating section from the operating profit subtotal on the face of the restated statement of profit or loss. Do not start from profit before tax.
+2. Adjust only for items inside operating profit: non-cash items, working capital, and operating items whose cash flows are investing or financing, such as the vehicle disposal gain (IAS 7.18(b)(i)–(iii)).
+3. Add operating cash flows whose income or expense is outside operating profit, which for Saher means income tax paid (IAS 7.18(b)(iv)).
+4. Present interest received and dividends received as separate lines in investing, and interest paid as a separate line in financing (IAS 7.31, 34A).
+5. Check that net cash flow and closing cash are unchanged from the IAS 1 version for the comparative year. The template's Cash_Flow sheet performs this check.
+
+### 7.5 Data you need
 
 Set up separate cash-book codes for interest paid on borrowings, interest paid on leases, interest received and dividends received, starting with the March 2027 quarter so that the FY2027 comparative can be built from records, not estimates.
 
@@ -312,7 +351,7 @@ Set up separate cash-book codes for interest paid on borrowings, interest paid o
 | H1 | Quarter and six months ending 31 Dec 2027 | Quarter ended 31 Dec 2026; six months ended 31 Dec 2026 |
 | 9M | Quarter and nine months ending 31 Mar 2028 | Quarter ended 31 Mar 2027; nine months ended 31 Mar 2027 |
 
-Use the **Quarterly** sheet of the template, which repeats the restatement for each comparative period.
+Use the **Quarterly** sheet of the template to see the IFRS 18 statement and the IAS 1 to IFRS 18 reconciliation for every comparative period side by side. For a single period, the **Restatement** sheet gives the same reconciliation in presentation form: choose the period in cell C4.
 
 ### 8.3 Steps for each quarter
 
@@ -322,7 +361,13 @@ Use the **Quarterly** sheet of the template, which repeats the restatement for e
 4. Prepare the reconciliation table and the MPM note.
 5. Reconcile any figure in the quarterly investor presentation to the interim statements before release.
 
+### 8.4 Who reviews what
+
+The reporting team prepares the restated comparative and the reconciliation; the Financial Controller reviews the classification of any new account; the Head of Financial Reporting reviews the MPM note against the investor materials; and the CFO approves the final interim report. In the first IFRS 18 quarter, give the auditor the restated comparatives and the reconciliation at least two weeks before the review deadline, because they are new and will take longer to review.
+
 ## 9. Controls and sign-off
+
+Each control below produces evidence that a reviewer can sign. Keep the evidence with the period's working papers. The template's Checks sheet is the first line of evidence; it does not replace review.
 
 | Control | Evidence | Reviewer |
 |---|---|---|
@@ -355,6 +400,7 @@ Use the **Quarterly** sheet of the template, which repeats the restatement for e
 | 16 | Draft specified-expense, function-description and MPM notes | Reporting team | 31 Aug 2027 | ☐ |
 | 17 | Redesign interim report template (C4 headings) | Reporting team | 31 Aug 2027 | ☐ |
 | 18 | Audit Committee review of FY2027 restatement and Q1 FY2028 format | CFO | 30 Sep 2027 | ☐ |
+| 18a | Brief the Audit Committee on IFRS 18 and the implementation plan | CFO | Q3 FY2027 meeting | ☐ |
 | 19 | Issue Q1 FY2028 with C5 reconciliation and MPM note | Reporting team | Statutory deadline | ☐ |
 | 20 | Train finance, treasury and investor-relations staff | Head of Financial Reporting | 30 Jun 2027 | ☐ |
 | 21 | Update covenant compliance model to agreed basis | Treasurer | 30 Jun 2027 | ☐ |
@@ -405,13 +451,24 @@ File: `Saher_IFRS18_Template.xlsx`. Blue cells are inputs; yellow cells are the 
 | Quarterly | Restatement for Q1, H1 and 9M comparatives |
 | Checks | All checks in one place; every cell must read OK |
 
-To restate a new period: copy the workbook, replace the blue inputs on Input_IAS1 (and Quarterly for interim periods), and confirm that every cell on Checks reads OK.
+To restate a new period:
+
+1. Save a copy of the workbook named for the period.
+2. Enter the IAS 1 amounts for the period in the right column of Input_IAS1, with the published totals underneath.
+3. Choose the period in Restatement!C4. The Restatement, MPM_EBITDA, Covenant and Cash_Flow sheets then use that period. The Quarterly sheet always shows every period.
+4. Replace the illustrative split on Specified_Expenses and the illustrative tax rate on MPM_EBITDA with ledger and tax-team figures.
+5. Enter working-capital movements and income tax paid on Cash_Flow.
+6. Confirm that every row on Checks reads OK and Overall reads ALL OK. If not, fix the inputs; never overwrite a formula.
+
+The cash flow inputs (interest and dividends paid and received) and the specified-expense totals are annual case facts for FY2026; replace them for any other period.
 
 ## References
 
 - European Union (2026) *Commission Regulation (EU) 2026/338 of 13 February 2026 amending Regulation (EU) 2023/1803 as regards International Financial Reporting Standard 18*. Official Journal of the European Union, L series, 16 February 2026 (EUR-Lex CELEX 32026R0338). Source of the IFRS 18 text, including Appendix C and the Appendix D amendments to IAS 7, IAS 33 and IAS 34.
 - IASB (2024) *IFRS 18 Presentation and Disclosure in Financial Statements*. London: IFRS Foundation, April 2024.
 - SECP (2025) *Notification S.R.O. 2444(I)/2025*, Islamabad, 12 December 2025, p. 1.
+- IFRS Foundation (2024) *Jurisdictional profile: Pakistan*, last updated 11 July 2024, ifrs.org, pp. 1, 4, 8–9.
+- ICAP (2025) *Reports of the Boards 2025: Report of the Accounting Standards Board*. Karachi: Institute of Chartered Accountants of Pakistan, pp. 162–163.
 - Saher Distributors Limited (2026) *IFRS 18 at Saher Distributors Limited: briefing paper for the CFO*, 15 December 2026.
 
 ## Items Claude could not verify
@@ -419,6 +476,7 @@ To restate a new period: copy the workbook, replace the blue inputs on Input_IAS
 1. IFRS 18 was read in the EU Official Journal copy, not on ifrs.org (subscription required).
 2. The split of specified expenses by function line in 6.2 is illustrative; Saher's ledger does not yet provide it.
 3. The 29% tax rate in 6.3 is an illustrative assumption.
-4. Statutory filing deadlines for Saher's quarterly and annual reports were not verified and are shown as "statutory deadline".
-5. Whether T-bills are cash equivalents or investments is not known; both are investing.
-6. The loan agreement's covenant definitions and testing frequency are not in the case facts.
+4. The paragraph of IAS 8 that requires disclosure of standards issued but not yet effective was not verified in this exercise; the FY2027 impact note is included as an IAS 8 requirement and good practice.
+5. Statutory filing deadlines for Saher's quarterly and annual reports were not verified and are shown as "statutory deadline".
+6. Whether T-bills are cash equivalents or investments is not known; both are investing.
+7. The loan agreement's covenant definitions and testing frequency are not in the case facts.
