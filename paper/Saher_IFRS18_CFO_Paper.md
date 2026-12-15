@@ -36,14 +36,14 @@ IFRS 18 *Presentation and Disclosure in Financial Statements* replaces IAS 1 (IF
 IAS 1 told companies what to include in financial statements but left the statement of profit or loss largely unstructured. The IASB found that over 60 of 100 companies it reviewed reported an operating profit, calculated in at least nine different ways, and that company-specific performance measures were often poorly explained (IASB, 2024). IFRS 18 responds with three changes:
 
 - **Defined structure.** Income and expenses fall into five categories: operating, investing, financing, income taxes and discontinued operations (IFRS 18.47). Two new required subtotals, operating profit or loss and profit or loss before financing and income taxes, sit alongside profit or loss (IFRS 18.69–72).
-- **Discipline over company-specific measures.** MPMs used in public communications must be disclosed in a single audited note with reconciliations (IFRS 18.117, 122–123).
+- **Discipline over company-specific measures.** MPMs used in public communications must be explained and reconciled in a single note within the financial statements, which brings them inside the audit (IFRS 18.117, 122–123).
 - **Better grouping of information.** Stronger aggregation and disaggregation principles (IFRS 18.41), limits on uninformative "other" labels (IFRS 18.B25–B26), and a note on specified expenses by nature for companies that present by function (IFRS 18.83).
 
 IFRS 18 applies to annual reporting periods beginning on or after 1 January 2027. Earlier application is permitted but must be disclosed (IFRS 18.C1). It is applied retrospectively under IAS 8 (IFRS 18.C2) and supersedes IAS 1 (IFRS 18.C8). Consequential amendments to IAS 7 and IAS 33 take effect at the same time (IAS 7.64; IAS 33.74F), and IAS 34 is amended so that MPM disclosures also appear in interim reports (IAS 34.16A(m)).
 
 ## 3. Pakistan adoption status
 
-IFRS Accounting Standards have legal force in Pakistan only once SECP notifies them under the Companies Act 2017, on the recommendation of ICAP (IFRS Foundation, 2024, pp. 1, 8–9). Listed companies such as Saher must apply IFRS as notified (IFRS Foundation, 2024, p. 4).
+In Pakistan, an IFRS Accounting Standard becomes legally binding when SECP notifies it under the Companies Act 2017, after ICAP's Accounting Standards Board and Council recommend it (IFRS Foundation, 2024, pp. 1, 8–9). Listed companies such as Saher must apply IFRS as notified (IFRS Foundation, 2024, p. 4).
 
 For IFRS 18 that process is complete:
 
@@ -85,7 +85,13 @@ Saher must present operating profit or loss, profit or loss before financing and
 
 ### 5.3 Expenses by function
 
-Saher may continue presenting expenses by function (IFRS 18.78). In return it must: keep a separate cost of sales line including all inventory expense (IFRS 18.82(a)); describe qualitatively what is in each function line (IFRS 18.82(b)); and disclose in a single note the totals of depreciation (280), amortisation (20), employee benefits (1,150), impairment losses (nil) and inventory write-downs (45), with the amount of each included in cost of sales, distribution costs and administrative expenses (IFRS 18.83). Saher knows the totals today, but not reliably the split by function line, so the general ledger needs that tagging. The implementation manual sets out the note in illustrative form.
+Saher may continue presenting expenses by function (IFRS 18.78). In return it must:
+
+- keep a separate cost of sales line that includes all inventory expense (IFRS 18.82(a));
+- describe in words what is in each function line (IFRS 18.82(b));
+- disclose in a single note the totals of depreciation (280), amortisation (20), employee benefits (1,150), impairment losses (nil) and inventory write-downs (45), and how much of each sits in cost of sales, distribution costs and administrative expenses (IFRS 18.83).
+
+Saher knows the totals today, but not reliably the split by function line, so the general ledger needs that tagging. The implementation manual sets out the note in illustrative form.
 
 ### 5.4 Labels
 
@@ -93,7 +99,7 @@ Saher may continue presenting expenses by function (IFRS 18.78). In return it mu
 
 ## 6. Management-defined performance measures
 
-An MPM is a subtotal of income and expenses that Saher uses in public communications outside the financial statements to give management's view of an aspect of the company's overall performance, and that is not a subtotal listed in IFRS 18.118 or required by IFRS (IFRS 18.117). A subtotal used in public communications is presumed to communicate management's view unless Saher can rebut that with reasonable and supportable information (IFRS 18.119–120).
+This is where IFRS 18 reaches into Saher's investor briefings. An MPM is a subtotal of income and expenses that Saher uses in public communications outside the financial statements to give management's view of an aspect of the company's overall performance, and that is not a subtotal listed in IFRS 18.118 or required by IFRS (IFRS 18.117). A subtotal used in public communications is presumed to communicate management's view unless Saher can rebut that with reasonable and supportable information (IFRS 18.119–120).
 
 For each MPM Saher must disclose, in one note, what it measures and why it is useful, how it is calculated, a reconciliation to the most comparable IFRS subtotal, and the income tax and non-controlling interest effect of each reconciling item, together with the method used for tax (IFRS 18.122–123, B141). Changes to MPMs require explanation and restated comparatives (IFRS 18.124). The same disclosures apply in quarterly reports (IAS 34.16A(m)).
 
@@ -109,7 +115,7 @@ IFRS 18 amends IAS 7 in two ways that affect Saher directly:
 - The indirect method must start from **operating profit or loss**, not profit before tax (IAS 7.18(b), 20).
 - For companies without a specified main business activity, **interest paid is financing** and **interest and dividends received are investing** (IAS 7.34A). Dividends paid remain financing (IAS 7.33A). The old paragraphs that allowed a choice are deleted (IAS 7.33, 34).
 
-Starting from operating profit simplifies Saher's reconciliation. Today it starts at profit before tax of 1,510 and has to add back finance costs (410) and deduct investment income (180) and the share of the associate (75). From FY2028 it starts at operating profit of 1,665, which already excludes all of those. Items inside operating profit whose cash sits elsewhere are still adjusted, for example the 30 gain on vehicle disposals, whose proceeds are investing cash flows (IAS 7.18(b)(iii)). Income tax paid stays in operating activities even though tax expense sits in its own category (IAS 7.18(b)(iv), 20).
+Starting from operating profit simplifies Saher's reconciliation. A reconciliation that starts at profit before tax of 1,510, as Saher's does today, typically has to add back finance costs (410) and deduct investment income (180) and the share of the associate (75). From FY2028 it starts at operating profit of 1,665, which already excludes all of those. Items inside operating profit whose cash sits elsewhere are still adjusted, for example the 30 gain on vehicle disposals, whose proceeds are investing cash flows (IAS 7.18(b)(iii)). Income tax paid stays in operating activities even though tax expense sits in its own category (IAS 7.18(b)(iv), 20).
 
 | Saher cash flow item | Today | Under amended IAS 7 | Effect on operating cash flow |
 |---|---|---|---|
@@ -133,7 +139,7 @@ Net cash flow is unchanged; investing cash flow rises by 175 and financing cash 
 | Distribution costs | (1,350) | | (1,350) | Operating |
 | Administrative expenses | (620) | | (620) | Operating |
 | Other income | 310 | (310) | – | Split below |
-| Other operating income: scrap sales 100, gain on vehicle disposals 30 | | 130 | 130 | Operating (IFRS 18.B48, B25–B26) |
+| Other operating income (note a) | | 130 | 130 | Operating (IFRS 18.B48, B25–B26) |
 | Other expenses | (95) | 95 | – | Split below |
 | Workers' Profit Participation Fund and Workers' Welfare Fund | | (70) | (70) | Operating (IFRS 18.52) |
 | Exchange loss on foreign supplier payable | | (25) | (25) | Operating (IFRS 18.B65) |
@@ -148,6 +154,8 @@ Net cash flow is unchanged; investing cash flow rises by 175 and financing cash 
 | **Profit before taxation** | **1,510** | | **1,510** | Not an MPM (IFRS 18.118(e)) |
 | Taxation | (450) | | (450) | Income taxes (IFRS 18.67) |
 | **Profit for the year** | **1,060** | | **1,060** | IFRS 18.69(c), 72 |
+
+Note a: scrap sales 100 and gain on disposal of delivery vehicles 30, disclosed in the notes so that the "other" label is explained (IFRS 18.B26).
 
 This table is also the shape of the line-by-line reconciliation required for the comparative year (IFRS 18.C3).
 
