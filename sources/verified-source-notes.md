@@ -34,6 +34,7 @@ This file records what was checked, where, and how. All three deliverables cite 
 | 69 | Required totals/subtotals: (a) operating profit or loss; (b) profit or loss before financing and income taxes; (c) profit or loss. |
 | 70 | Operating profit or loss = all income and expenses in the operating category. |
 | 71 | Profit or loss before financing and income taxes = operating profit or loss + investing category. |
+| 72 | Profit or loss is the total of income less expenses: all categories. |
 | 75 | Required line items, including (a)(iii) share of profit or loss of equity-accounted associates and joint ventures, (a)(iv) income tax, and (b)(i) interest revenue calculated using the effective interest method. |
 | 78 | Operating expenses presented by nature, by function, or both, to give the most useful structured summary. |
 | 82 | If function line items are presented: (a) separate cost of sales line item including IAS 2.38 inventory expense; (b) qualitative description of the nature of expenses in each function line item. |
@@ -71,6 +72,7 @@ This file records what was checked, where, and how. All three deliverables cite 
 | 33A | Dividends paid are financing cash flows. |
 | 34A | Entities without a specified main business activity classify (a) interest paid as financing and (b) interest and dividends received as investing. |
 | 34B | Entities with a specified main business activity follow their IFRS 18 profit-or-loss classification. |
+| 33, 34 | Deleted by IFRS 18 (they previously allowed a choice of classification for interest and dividends). |
 | 64 | The amendments apply when the entity applies IFRS 18. |
 
 ## IAS 34 and IAS 33 as amended by IFRS 18 (Appendix D)
@@ -78,6 +80,7 @@ This file records what was checked, where, and how. All three deliverables cite 
 | Para | Requirement (paraphrase) |
 |---|---|
 | IAS 34.16A(m) | Interim reports include the MPM disclosures required by IFRS 18 paras 121–125. |
+| IAS 33.74F | IFRS 18 amendments to IAS 33 apply when the entity applies IFRS 18. |
 | IAS 33.73B–73C | Additional per-share amounts are allowed only in the notes and only using a para 69/86/118 total or subtotal or an MPM as numerator; MPM numerators need IFRS 18 paras 121–125 disclosures. |
 
 ## SECP S.R.O. 2444(I)/2025 (original, one page)
