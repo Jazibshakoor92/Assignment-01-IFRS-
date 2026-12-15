@@ -439,6 +439,25 @@ for rr, lab, f, note in items:
         ws.cell(row=rr, column=3, value=note).font = Font(name=F, italic=True)
 ws["B9"].comment = Comment("Illustrative 29% statutory rate. Replace with the rate confirmed by the tax team and disclose the B141 method.", "Template")
 
+# Tax-rate sensitivity (super tax)
+ws["A26"] = "Tax-rate sensitivity (B141(a) statutory rate)"
+ws["A26"].font = BOLD
+sens = [
+    (27, "Super tax rate on income above Rs 500 million", 0.08, "ASSUMPTION: PwC Worldwide Tax Summaries, reviewed 24 Aug 2026; tax team to confirm", PCT),
+    (28, "Statutory rate including super tax", "=B9+B27", "", PCT),
+    (29, "Tax effect at rate including super tax", "=B8*B28", "IFRS 18.123(d), B141(a)", NUM1),
+    (30, "Adjusted profit after tax at rate including super tax", "=B20+B21+B29", "Compare with B24", NUM1),
+]
+for rr, lab, f, note, fmt in sens:
+    ws.cell(row=rr, column=1, value=lab).font = BLACK
+    c = ws.cell(row=rr, column=2, value=f)
+    c.number_format = fmt
+    c.font = BLUE if isinstance(f, (int, float)) else BLACK
+    if isinstance(f, (int, float)):
+        c.fill = YELLOW
+    if note:
+        ws.cell(row=rr, column=3, value=note).font = Font(name=F, italic=True)
+
 # ---------------------------------------------------------------- Covenant
 ws = wb.create_sheet("Covenant")
 title(ws, "Term-loan covenant: EBITDA at least X times finance costs", "Basis depends on the loan agreement (not in case facts).")
@@ -478,8 +497,27 @@ for rr, lab, b, c, fmt in cov:
             cell.fill = YELLOW
         elif "!" in str(v):
             cell.font = GREEN
-ws["A18"] = "Source: covenant of 4x EBITDA to finance costs is a case fact. Definitions, testing dates and any frozen-GAAP clause must be taken from the loan agreement."
-ws["A18"].font = Font(name=F, italic=True)
+ws["A18"] = "Levy sensitivity (IFRS 18.67; ICAP ASB 2024 guidance on minimum and final taxes)"
+ws["A18"].font = BOLD
+lev = [
+    (19, "Part of the tax charge that is a levy (classified in operating)", None, 0, NUM),
+    (20, "EBITDA, IFRS 18 basis, after levy", None, "=C6-C19", NUM),
+    (21, "Cover after levy (x)", None, "=IF(C7=0,0,C20/C7)", MULT),
+    (22, "Compliant after levy?", None, '=IF(C21>=C5,"Yes","BREACH")', None),
+    (23, "Levy that would cause a breach (equals IFRS 18 headroom)", None, "=C10", NUM),
+]
+for rr, lab, b, c, fmt in lev:
+    ws.cell(row=rr, column=1, value=lab).font = BLACK
+    cell = ws[f"C{rr}"]
+    cell.value = c
+    if fmt:
+        cell.number_format = fmt
+    if isinstance(c, (int, float)):
+        cell.font = BLUE
+        cell.fill = YELLOW
+ws["C19"].comment = Comment("Enter any final tax or minimum-tax levy that the tax team says is outside IAS 12. Case facts treat all 450 as income tax, so the default is nil.", "Template")
+ws["A25"] = "Source: covenant of 4x EBITDA to finance costs is a case fact. Definitions, testing dates and any frozen-GAAP clause must be taken from the loan agreement. Levy amount is not in the case facts (default nil)."
+ws["A25"].font = Font(name=F, italic=True)
 
 # ---------------------------------------------------------------- Cash_Flow
 ws = wb.create_sheet("Cash_Flow")
@@ -568,6 +606,8 @@ checks = [
     ("Cash flow: net change in cash is nil", '=IF(ROUND(Cash_Flow!B30,2)=0,"OK","ERROR")'),
     ("Cash flow: operating cash flow difference equals interest/dividend reclassification", '=IF(ROUND(Cash_Flow!B27-(Cash_Flow!B5-Cash_Flow!B6-Cash_Flow!B7),2)=0,"OK","ERROR")'),
     ("FY2026 worked example: restated operating profit = 1,665", f'=IF(Restatement!C4<>"FY2026","n/a",IF(Restatement!E{pos["OP"]}=1665,"OK","ERROR"))'),
+    ("MPM tax sensitivity: Adjusted PAT difference equals gain x super tax", '=IF(ROUND(MPM_EBITDA!B30-MPM_EBITDA!B24-MPM_EBITDA!B8*MPM_EBITDA!B27,4)=0,"OK","ERROR")'),
+    ("Levy sensitivity: EBITDA after levy reconciles", '=IF(ROUND(Covenant!C6-Covenant!C19-Covenant!C20,2)=0,"OK","ERROR")'),
     ("FY2026 worked example: PBFIT = 1,920", f'=IF(Restatement!C4<>"FY2026","n/a",IF(Restatement!E{pos["PBFIT"]}=1920,"OK","ERROR"))'),
 ]
 header(ws, 4, ["Check", "Result"])

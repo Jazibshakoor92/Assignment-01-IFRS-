@@ -31,7 +31,7 @@ Where the manual says "judgement", the decision belongs in the classification po
 
 ### 2.1 Key dates
 
-IFRS 18 applies to annual periods beginning on or after 1 January 2027 (IFRS 18.C1), and SECP has notified it for the same periods (S.R.O. 2444(I)/2025, p. 1). Saher's first such period is the year ending 30 June 2028. IFRS 18 is applied retrospectively (IFRS 18.C2), so the year ending 30 June 2027 is restated as the comparative. Saher will not early adopt (CFO paper, recommendation 1). The standard reached Saher through the normal Pakistani route: ICAP's Accounting Standards Board and Council recommended it, and SECP notified it (ICAP, 2025, pp. 162–163; IFRS Foundation, 2024, pp. 8–9).
+IFRS 18 applies to annual periods beginning on or after 1 January 2027 (IFRS 18.C1), and SECP has notified it for the same periods (S.R.O. 2444(I)/2025, p. 1). Saher's first such period is the year ending 30 June 2028. IFRS 18 is applied retrospectively under IAS 8, which IFRS 18 renames *Basis of Preparation of Financial Statements* (IFRS 18.C2), so the year ending 30 June 2027 is restated as the comparative. Saher will not early adopt (CFO paper, recommendation 1). The standard reached Saher through the normal Pakistani route: ICAP's Accounting Standards Board and Council recommended it, and SECP notified it (ICAP, 2025, pp. 162–163; IFRS Foundation, 2024, pp. 8–9).
 
 | Period | Reported under | What happens to it |
 |---|---|---|
@@ -72,14 +72,14 @@ Before classifying anything, record whether Saher invests in assets or provides 
 The operating category is defined by exclusion: it holds everything that is not investing, financing, income taxes or discontinued operations (IFRS 18.52). So the practical method is to test the four specific categories first and let everything else fall into operating. Work down the list; the first category that fits is the answer.
 
 1. **Discontinued operations.** Income and expenses from discontinued operations (IFRS 18.47(e), 68). Saher has none.
-2. **Income taxes.** Only tax expense or income within the scope of IAS 12 (IFRS 18.67). Workers' Profit Participation Fund (WPPF) and Workers' Welfare Fund (WWF) are not IAS 12 income taxes, so they are not here.
+2. **Income taxes.** Only tax expense or income within the scope of IAS 12 (IFRS 18.67). Workers' Profit Participation Fund (WPPF) and Workers' Welfare Fund (WWF) are not IAS 12 income taxes, so they are not here. Nor are levies: ICAP guidance treats final taxes, and the part of minimum tax above normal tax, as levies outside IAS 12 (ICAP ASB, 2024, paras B3, D1–D2), and the IFRS Interpretations Committee has confirmed that such charges cannot be presented in the income taxes category (IFRS IC, 2026). A levy is neither investing nor financing, so it falls to operating (step 5).
 3. **Financing.** For liabilities that arise only from raising finance, such as the term loan and running finance: all income and expenses from measuring the liability, including interest, and incremental issue costs (IFRS 18.59(a), 60, B51–B52). For other liabilities, such as lease liabilities: only interest and the effect of changes in interest rates (IFRS 18.59(b), 61, B53(c), B54(c)).
 4. **Investing.** Income and expenses from equity-accounted associates; from cash and cash equivalents; and from assets that generate a return individually and largely independently of Saher's other resources, such as listed shares and T-bills held as investments (IFRS 18.53–54, B46).
 5. **Operating.** Everything else (IFRS 18.52). This includes volatile and unusual items (IFRS 18.B42) and gains on disposal of property, plant and equipment, because vehicles do not generate a return on their own (IFRS 18.B48).
 
 ### 3.3 Step 3: special items
 
-- **Foreign exchange differences** go in the same category as the item that caused them (IFRS 18.B65). The exchange loss on the amount owed to a foreign supplier is operating, because the payable arises from buying goods (IFRS 18.B66(a), B53(a)).
+- **Foreign exchange differences** go in the same category as the item that caused them (IFRS 18.B65). The exchange loss on the amount owed to a foreign supplier is operating, because the payable arises from buying goods and the related expense (cost of the goods) is operating (IFRS 18.B53(a), B55(a)). IFRS 18.B66(a) gives the mirror-image example for a foreign-currency receivable.
 - **Labels.** Use "other" only when no more informative label exists; if you must, make it precise (for example, "other operating income") and explain large amounts in a note (IFRS 18.B25–B26).
 - **Required line items.** Present separately interest revenue calculated using the effective interest method and the share of profit of associates accounted for using the equity method (IFRS 18.75(a)(iii), 75(b)(i)).
 - **Payables on extended credit.** If a foreign supplier ever grants extended credit with an interest element, the interest goes to financing (IFRS 18.B54(a)) while the purchase cost stays operating (IFRS 18.B55(a)). The exchange difference is then allocated by judgement to one category, not split between them (IFRS 18.B67). Saher's current supplier payable has no interest element, so its exchange loss is entirely operating.
@@ -88,7 +88,7 @@ The operating category is defined by exclusion: it holds everything that is not 
 
 When the ledger team opens a new income or expense account, the preparer completes the category tag before the account can be posted to. Ask four questions in order:
 
-1. Is it tax within IAS 12? If yes, income taxes. If it is a levy or a contribution calculated on profit but not an income tax, such as WPPF or WWF, it is not.
+1. Is it tax within IAS 12? If yes, income taxes. If it is a levy (including final tax and the levy part of minimum tax under ICAP guidance) or a contribution calculated on profit but not an income tax, such as WPPF or WWF, it is not; classify it as operating and ask the tax team to confirm.
 2. Does it arise on a borrowing or on a lease liability, or on another liability for which Saher identifies interest? If it is interest or an interest-rate effect, financing.
 3. Does it arise on cash, bank deposits, T-bills, listed shares, the associate, or another asset that earns a return on its own? If yes, investing.
 4. Otherwise, operating.
@@ -114,7 +114,7 @@ Three worked examples. An arrangement fee paid to the bank to set up a new term 
 | Finance costs | Interest on running finance and term loan | (350) | Financing | Interest on borrowings | IFRS 18.59(a), 60, B52(a) |
 | Finance costs | Interest on lease liabilities | (60) | Financing | Interest on lease liabilities | IFRS 18.61(a), B54(c) |
 | Share of profit of associate | 30% logistics associate, equity method | 75 | Investing | Share of profit of associate | IFRS 18.53(a), 75(a)(iii) |
-| Taxation | Current and deferred tax | (450) | Income taxes | Income tax expense | IFRS 18.67, 75(a)(iv) |
+| Taxation | Current and deferred tax | (450) | Income taxes | Income tax expense | IFRS 18.67, 75(a)(iv) (assumes no part is a levy; see 3.2 and checklist item 6a) |
 
 ### 4.2 Statement of financial position items and where their income and expenses go
 
@@ -245,7 +245,9 @@ Saher presents expenses by function, so it must disclose, in one note, the total
 | Impairment losses (IAS 36) | – | – | – | – |
 | Inventory write-downs | 45 | – | – | 45 |
 
-Also state that no line item outside the operating category includes these expenses (IFRS 18.83(b)(ii)). If any amount in the note was capitalised in inventory rather than expensed, explain that fact and name the assets (IFRS 18.B84(b)).
+Also state that no line item outside the operating category includes these expenses (IFRS 18.83(b)(ii)).
+
+**Judgement on WPPF.** WPPF is a statutory profit-sharing scheme for workers and is arguably an IAS 19 employee benefit. If the policy paper concludes that it is, add the WPPF part of the 70 charge to the employee benefits total and show it against the "Workers' Profit Participation Fund and Workers' Welfare Fund" line, which then becomes a fourth column in this note (IFRS 18.83(a)(iii), 83(b)(i)). WWF is a levy on the company rather than a benefit for its own employees, so it stays out of the note. The case does not split the 70 between WPPF and WWF, so the table above excludes both. If any amount in the note was capitalised in inventory rather than expensed, explain that fact and name the assets (IFRS 18.B84(b)).
 
 ### 6.3 Management-defined performance measures (IFRS 18.117–124)
 
@@ -276,7 +278,7 @@ Also state that no line item outside the operating category includes these expen
 | Gain on disposal of delivery vehicles | (30.0) | 8.7 | – |
 | **Adjusted profit after tax** | **1,038.7** | | |
 
-The tax effect is calculated at the statutory rate of 29% applicable to the gain (IFRS 18.123(d)–(e), B141(a)). *The 29% rate is an illustrative assumption; replace it with the rate the tax team confirms.*
+The tax effect is calculated at the statutory rate of 29% applicable to the gain (IFRS 18.123(d)–(e), B141(a)). *The 29% rate is an illustrative assumption; replace it with the rate the tax team confirms.* Saher's income is above the Rs 500 million super tax threshold. If super tax (8%) is treated as part of the statutory rate, the rate is 37%, the tax effect 11.1 and Adjusted profit after tax 1,041.1 (PwC, 2026). The template's MPM_EBITDA sheet shows both.
 
 If Saher reports any additional per-share amount based on an MPM, such as adjusted earnings per share, it may appear only in the notes and must carry the same MPM disclosures (IAS 33.73B–73C).
 
@@ -379,6 +381,8 @@ Each control below produces evidence that a reviewer can sign. Keep the evidence
 | Covenant calculation on agreed basis | Treasury pack | Treasurer |
 | Policy paper agreed | Auditor clearance memo | Head of Financial Reporting |
 
+The covenant control uses the template's Covenant sheet. On FY2026 figures it shows cover of 5.23x on the old basis and 4.79x on the IFRS 18 basis, against a minimum of 4.0x, and an equivalent reset multiple of about 3.66x (CFO paper, section 8.3). Its levy test shows that a levy of up to 325 classified in operating would still leave cover at or above the 4.0x minimum.
+
 ## 10. Implementation checklist
 
 | # | Task | Owner | Due | Done |
@@ -388,7 +392,8 @@ Each control below produces evidence that a reviewer can sign. Keep the evidence
 | 3 | Tag every GL account with category and IFRS 18 line | Financial Controller | 28 Feb 2027 | ☐ |
 | 4 | Set up cost-centre tagging for the five specified expenses | Financial Controller | 28 Feb 2027 | ☐ |
 | 5 | Set up separate cash-book codes for interest and dividends | Financial Controller | 28 Feb 2027 | ☐ |
-| 6 | Draft classification policy paper (scrap sales, WPPF/WWF, T-bills, labels) | Head of Financial Reporting | 28 Feb 2027 | ☐ |
+| 6 | Draft classification policy paper (scrap sales, WPPF/WWF including WPPF as IAS 19, T-bills, labels, levies) | Head of Financial Reporting | 28 Feb 2027 | ☐ |
+| 6a | Tax team confirms whether any part of the tax charge is a levy (final tax on dividends, minimum tax) and the B141 rate; monitor the IASB project on taxes that are not income taxes | Head of Tax | 31 Mar 2027 | ☐ |
 | 7 | Agree policy paper with external auditor | Head of Financial Reporting | 31 Mar 2027 | ☐ |
 | 8 | Send lender letter on covenant definitions | Treasurer | 31 Mar 2027 | ☐ |
 | 9 | Restate Q1 FY2027 in template | Reporting team | 15 Apr 2027 | ☐ |
@@ -435,6 +440,8 @@ Each control below produces evidence that a reviewer can sign. Keep the evidence
 
 **WPPF / WWF.** Workers' Profit Participation Fund and Workers' Welfare Fund; operating expenses for Saher.
 
+**Levy.** A tax or charge imposed by government that is not an income tax under IAS 12, such as final tax under ICAP guidance. Never in the income taxes category (IFRS 18.67).
+
 ## 12. Excel template guide
 
 File: `Saher_IFRS18_Template.xlsx`. Blue cells are inputs; yellow cells are the ones you fill in; black cells are formulas. Do not overwrite formulas.
@@ -446,8 +453,8 @@ File: `Saher_IFRS18_Template.xlsx`. Blue cells are inputs; yellow cells are the 
 | Mapping | Each component's category and IFRS 18 line (drop-down), with basis |
 | Restatement | IFRS 18 statement and C3/C5 reconciliation built by formula; control checks |
 | Specified_Expenses | IFRS 18.83 note matrix with total checks |
-| MPM_EBITDA | EBITDA on both bases, Adjusted PAT with tax effect, MPM status |
-| Covenant | Cover, minimum EBITDA and headroom on both bases |
+| MPM_EBITDA | EBITDA on both bases, Adjusted PAT with tax effect, MPM status, tax-rate sensitivity (29% vs 37% with super tax) |
+| Covenant | Cover, minimum EBITDA and headroom on both bases; levy sensitivity (effect on cover if part of the tax charge is a levy classified in operating) |
 | Cash_Flow | IAS 7 reclassification and bridge |
 | Quarterly | Restatement for Q1, H1 and 9M comparatives |
 | Checks | All checks in one place; every cell must read OK |
@@ -470,6 +477,10 @@ The cash flow inputs (interest and dividends paid and received) and the specifie
 - SECP (2025) *Notification S.R.O. 2444(I)/2025*, Islamabad, 12 December 2025, p. 1.
 - IFRS Foundation (2024) *Jurisdictional profile: Pakistan*, last updated 11 July 2024, ifrs.org, pp. 1, 4, 8–9.
 - ICAP (2025) *Reports of the Boards 2025: Report of the Accounting Standards Board*. Karachi: Institute of Chartered Accountants of Pakistan, pp. 162–163.
+- ICAP Accounting Standards Board (2024) *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, May 2024, paras B3, D1–D2, E3, icap.net.pk.
+- IFRS Interpretations Committee (2026) Agenda decision on presenting taxes or other charges that are not income taxes within the scope of IAS 12 under IFRS 18, finalised March 2026, ifrs.org.
+- IASB (2026) Staff paper AP12A, IASB meeting July 2026, paras 13, 15 (proposed amendment for taxes that substitute for income taxes), ifrs.org.
+- PwC (2026) *Worldwide Tax Summaries: Pakistan, Corporate – Taxes on corporate income*, last reviewed 24 August 2026.
 - Saher Distributors Limited (2026) *IFRS 18 at Saher Distributors Limited: briefing paper for the CFO*, 15 December 2026.
 
 ## Items Claude could not verify
@@ -481,3 +492,6 @@ The cash flow inputs (interest and dividends paid and received) and the specifie
 5. Statutory filing deadlines for Saher's quarterly and annual reports were not verified and are shown as "statutory deadline".
 6. Whether T-bills are cash equivalents or investments is not known; both are investing.
 7. The loan agreement's covenant definitions and testing frequency are not in the case facts.
+8. The ICAP levy guidance, the Interpretations Committee agenda decision and the IASB staff paper were read through a summarising tool. Whether any part of the 450 tax charge is a levy is not in the case facts.
+9. Pakistani tax rates (29%, 8% super tax, 1.25% minimum tax) come from PwC, a secondary source.
+10. The split of the 70 WPPF/WWF charge, and whether WPPF is an IAS 19 employee benefit, are not in the case facts.

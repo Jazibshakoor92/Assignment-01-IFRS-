@@ -363,7 +363,7 @@ function card(slide, x, y, w, h, fill, name) {
     "[About 1.5 minutes] This is the change most relevant to the Committee's oversight role. A management-defined performance measure is a subtotal we use in public, outside the financial statements, to show management's view of performance. If we use a subtotal in investor briefings, it is presumed to be one. " +
     "Each such measure must be explained, calculated, reconciled to an IFRS subtotal and tax-effected in a single note, in the annual statements and in every quarterly report. So these numbers come inside the audit and the interim review. " +
     "EBITDA can stay outside these rules if we define it on the IFRS 18 basis, as on the previous slide, and remember to add back any impairments. " +
-    "Adjusted profit after tax is different. It is an MPM. It would be 1,038.7: profit of 1,060, less the 30 vehicle gain, plus 8.7 of tax at an assumed 29 percent. But we sell vehicles every year, so presenting that gain as something to strip out is hard to justify. Management's default is to stop publishing it; the CFO will decide by 30 June 2027."
+    "Adjusted profit after tax is different. It is an MPM. It would be 1,038.7: profit of 1,060, less the 30 vehicle gain, plus 8.7 of tax at an assumed 29 percent, or 1,041.1 if the 8 percent super tax is included in the statutory rate. But we sell vehicles every year, so presenting that gain as something to strip out is hard to justify. Management's default is to stop publishing it; the CFO will decide by 30 June 2027."
   );
 
   // ================= 11. Cash flow
@@ -466,6 +466,7 @@ function card(slide, x, y, w, h, fill, name) {
     ["Investor confusion as the EBITDA series breaks", "Medium", "Bridge at April 2027 briefing, ahead of first IFRS 18 quarter"],
     ["MPM errors now inside audit scope", "Medium", "Single tie-out control; CFO sign-off; Committee review each quarter"],
     ["Disagreement with auditor on judgements", "Medium", "Policy paper agreed by 31 Mar 2027"],
+    ["Taxes treated as levies, not income tax (ICAP)", "Medium", "Tax team confirms by 31 Mar 2027; template levy test; track IASB project"],
   ];
   const rt = [[
     { text: "Risk", options: { bold: true, color: "FFFFFF", fill: { color: HEX.green } } },
@@ -477,11 +478,11 @@ function card(slide, x, y, w, h, fill, name) {
     { text: r[1], options: { bold: true, color: "FFFFFF", align: "center", fill: { color: r[1] === "High" ? HEX.red : HEX.amber } } },
     { text: r[2] },
   ]));
-  s.addTable(rt, { x: 0.6, y: 1.65, w: 12.1, colW: [4.6, 1.3, 6.2], fontSize: 14, fontFace: "Calibri", color: "1B2B26", valign: "middle", border: { type: "solid", pt: 0.5, color: "D0D7D3" }, rowH: [0.4, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72], objectName: "Risk table" });
-  source(s, "CFO paper §§4, 8–9; manual §§2, 9–10. Ratings are management's assessment");
+  s.addTable(rt, { x: 0.6, y: 1.65, w: 12.1, colW: [4.6, 1.3, 6.2], fontSize: 13, fontFace: "Calibri", color: "1B2B26", valign: "middle", border: { type: "solid", pt: 0.5, color: "D0D7D3" }, rowH: [0.4, 0.64, 0.64, 0.64, 0.64, 0.64, 0.64, 0.64], objectName: "Risk table" });
+  source(s, "CFO paper §§4, 5.5, 8–9; manual §§2, 3.2, 9–10; ICAP ASB (2024) levy guidance; IFRS 18.67. Ratings are management's assessment");
   s.addNotes(
     "[About 1 minute] We rate two risks as high. The first is data: FY2027 is already running, and if we do not tag accounts and separate interest and dividend cash flows by the end of February, we will be rebuilding the comparative from estimates. The second is the covenant: headroom shrinks and definitions are uncertain, so we want the lender engaged by the end of March. " +
-    "Four risks are medium. The first-year quarterly reconciliations are new and on a tight deadline, so we will dry-run the first two quarters of FY2027 by mid-April. Investors may be confused when the EBITDA series breaks, so we will brief them early. MPM numbers now fall inside audit scope, so a single tie-out control and your quarterly review matter. And we could disagree with the auditor on judgements such as WPPF and WWF, which the policy paper is designed to settle early. " +
+    "Five risks are medium. The first-year quarterly reconciliations are new and on a tight deadline, so we will dry-run the first two quarters of FY2027 by mid-April. Investors may be confused when the EBITDA series breaks, so we will brief them early. MPM numbers now fall inside audit scope, so a single tie-out control and your quarterly review matter. And we could disagree with the auditor on judgements such as WPPF and WWF, which the policy paper is designed to settle early. Finally, a Pakistan-specific point: ICAP guidance treats final taxes, and part of minimum tax, as levies rather than income tax. Under IFRS 18 a levy cannot sit in the income taxes category, so it would probably reduce operating profit and EBITDA. Our exposure looks small, mainly final tax on dividends, but the tax team will confirm by the end of March, and the IASB may still amend the rule. " +
     "These ratings are management's assessment; we welcome the Committee's challenge."
   );
 
@@ -527,9 +528,10 @@ function card(slide, x, y, w, h, fill, name) {
   s.addText([
     { text: "Not verified", options: { bold: true, fontFace: "Cambria", fontSize: 18, color: C.text2, breakLine: true } },
     { text: "Loan agreement definitions and testing dates", options: { bullet: true, breakLine: true } },
-    { text: "Tax rate on the vehicle gain (29% assumed)", options: { bullet: true, breakLine: true } },
+    { text: "Tax rate on the vehicle gain (29% assumed; 37% with super tax)", options: { bullet: true, breakLine: true } },
     { text: "Split of specified expenses by function line", options: { bullet: true, breakLine: true } },
     { text: "Whether SECP would accept early application", options: { bullet: true, breakLine: true } },
+    { text: "Whether any part of the 450 tax charge is a levy", options: { bullet: true, breakLine: true } },
     { text: "ICAP and IASB pages read via a summarising tool", options: { bullet: true } },
   ], { x: 7.05, y: 1.9, w: 5.4, h: 3.2, fontSize: 15, color: C.text1, valign: "top", paraSpaceAfter: 6, isTextBox: true, margin: 0 });
   card(s, 0.6, 5.5, 12.1, 1.0, C.text2, "Method banner");
