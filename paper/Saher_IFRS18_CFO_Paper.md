@@ -7,6 +7,7 @@ date: "15 December 2026"
 # IFRS 18 at Saher Distributors Limited
 
 **Briefing paper for the Chief Financial Officer**
+
 Prepared by: Financial Reporting | Date: 15 December 2026 | Status: draft for discussion
 
 All amounts are in Rs million unless stated otherwise. Saher's FY2026 figures are used as an illustrative restatement; the comparative that will actually be restated is FY2027.

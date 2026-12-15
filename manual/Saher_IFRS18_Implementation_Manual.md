@@ -7,6 +7,7 @@ date: "15 December 2026"
 # IFRS 18 Implementation Manual
 
 **Saher Distributors Limited, Finance Team**
+
 Version 1.0 | 15 December 2026 | Owner: Head of Financial Reporting
 
 All amounts are in Rs million. FY2026 figures are used to rehearse the restatement. The comparative that will actually be restated is FY2027 (year ending 30 June 2027). This manual agrees with the CFO paper *IFRS 18 at Saher Distributors Limited* (15 December 2026); where you see the same figure in both, it is the same figure.
