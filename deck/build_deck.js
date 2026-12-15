@@ -44,7 +44,7 @@ pres.defineSlideMaster({
   margin: [0.5, 0.6, 0.7, 0.6],
   objects: [
     { placeholder: { options: { name: "kicker", type: "body", x: 0.6, y: 0.3, w: 12.1, h: 0.35, fontFace: "Calibri", fontSize: 12, bold: true, color: C.accent2, charSpacing: 1 }, text: "" } },
-    { placeholder: { options: { name: "title", type: "title", x: 0.6, y: 0.62, w: 12.1, h: 0.85, fontFace: "Cambria", fontSize: 30, bold: true, color: C.text2, valign: "top" }, text: "" } },
+    { placeholder: { options: { name: "title", type: "title", x: 0.6, y: 0.62, w: 12.1, h: 0.85, fontFace: "Cambria", fontSize: 30, bold: true, color: C.text2, valign: "top", align: "left" }, text: "" } },
     { text: { text: "Saher Distributors Limited  |  Audit Committee  |  IFRS 18", options: { x: 0.6, y: 7.08, w: 7, h: 0.3, fontFace: "Calibri", fontSize: 10, color: C.accent6 } } },
   ],
   slideNumber: { x: 12.2, y: 7.08, w: 0.5, h: 0.3, fontFace: "Calibri", fontSize: 10, color: C.accent6, align: "right" },
@@ -97,7 +97,7 @@ function card(slide, x, y, w, h, fill, name) {
     { text: "Prepared 15 December 2026 for the Q3 FY2027 meeting  |  Rs million unless stated" },
   ], { placeholder: "body" });
   s.addNotes(
-    "[About 1 minute] Good morning. This item is about IFRS 18, the new standard that replaces IAS 1 for how we present our financial statements. " +
+    "[About 0.5 minutes; total talk about 18 minutes, leaving 2 for questions] Good morning. This item is about IFRS 18, the new standard that replaces IAS 1 for how we present our financial statements. " +
     "I want to cover four things in twenty minutes: what is changing and when; what it does to our reported results; the decisions we need from this Committee; and the main risks and next steps. " +
     "The headline is that nothing about our business or our profit changes, but the way our profit and cash flows are presented does, and so do the numbers we give our lender and our investors. " +
     "Because the comparative year, FY2027, is already running, some of these decisions need to be taken today rather than next year. " +
@@ -105,7 +105,7 @@ function card(slide, x, y, w, h, fill, name) {
   );
 
   // ================= 2. Key messages
-  s = content("Opening", "KEY MESSAGES", "Profit does not change; its presentation, our EBITDA and our covenant headroom do");
+  s = content("Opening", "KEY MESSAGES", "Profit is unchanged; EBITDA and covenant headroom fall");
   const stats = [
     ["1 Jul 2027", "First IFRS 18 year begins (FY2028). FY2027 is restated as the comparative.", HEX.green],
     ["−180", "Operating profit: 1,845 becomes 1,665 as investment income moves to investing.", HEX.sage],
@@ -114,20 +114,20 @@ function card(slide, x, y, w, h, fill, name) {
   ];
   stats.forEach((st, i) => {
     const x = 0.6 + i * 3.05;
-    card(s, x, 1.75, 2.85, 3.3, C.background2, "Stat card " + (i + 1));
+    card(s, x, 1.75, 2.85, 2.9, C.background2, "Stat card " + (i + 1));
     s.addText(st[0], { x: x + 0.2, y: 1.95, w: 2.45, h: 1.1, fontFace: "Cambria", fontSize: 40, bold: true, color: st[2], isTextBox: true, margin: 0 });
-    s.addText(st[1], { x: x + 0.2, y: 3.1, w: 2.45, h: 1.8, fontSize: 15, color: C.text1, valign: "top", isTextBox: true, margin: 0 });
+    s.addText(st[1], { x: x + 0.2, y: 3.1, w: 2.45, h: 1.4, fontSize: 15, color: C.text1, valign: "top", isTextBox: true, margin: 0 });
   });
-  card(s, 0.6, 5.3, 12.1, 1.2, C.text2, "Message banner");
+  card(s, 0.6, 4.95, 12.1, 1.2, C.text2, "Message banner");
   s.addText([
     { text: "Unchanged: ", options: { bold: true, color: C.background1 } },
     { text: "revenue 18,000, profit before tax 1,510, profit for the year 1,060.  ", options: { color: C.background1 } },
     { text: "Today: ", options: { bold: true, color: C.accent2 } },
-    { text: "five decisions requested (slide 13).", options: { color: C.background1 } },
-  ], { x: 0.9, y: 5.4, w: 11.5, h: 1.0, fontSize: 18, valign: "middle", isTextBox: true, margin: 0 });
+    { text: "five decisions for the Committee (slide 13).", options: { color: C.background1 } },
+  ], { x: 0.9, y: 5.05, w: 11.5, h: 1.0, fontSize: 18, valign: "middle", isTextBox: true, margin: 0 });
   source(s, "IFRS 18.C1–C3, 53, 118(b); IAS 7.34A; S.R.O. 2444(I)/2025, p. 1; FY2026 case figures");
   s.addNotes(
-    "[About 1.5 minutes] Four numbers summarise the paper. First, the date: our first IFRS 18 year starts on 1 July 2027, but because the standard is applied retrospectively, the year we are in now has to be restated as the comparative. " +
+    "[About 1 minute] Four numbers summarise the paper. First, the date: our first IFRS 18 year starts on 1 July 2027, but because the standard is applied retrospectively, the year we are in now has to be restated as the comparative. " +
     "Second, operating profit falls by 180 million, from 1,845 to 1,665, because profit on bank deposits and T-bills, and dividends, move out of operating profit into a new investing category. " +
     "Third, if EBITDA keeps being calculated from operating profit, it falls from 2,145 to 1,965, and our loan covenant cover falls from 5.23 times to 4.79 times against a minimum of 4. We stay compliant, but with less room. " +
     "Fourth, operating cash flow rises by 220 million on paper, because interest paid moves to financing and interest and dividends received move to investing. There is no change in actual cash. " +
@@ -136,7 +136,7 @@ function card(slide, x, y, w, h, fill, name) {
 
   // ================= 3. Why
   pres.addSection({ title: "A. What is changing and when" });
-  s = content("A. What is changing and when", "A  |  WHAT IS CHANGING AND WHEN", "IFRS 18 replaces IAS 1 to make profit comparable and alternative measures disciplined");
+  s = content("A. What is changing and when", "A  |  WHAT IS CHANGING AND WHEN", "IFRS 18 replaces IAS 1 to make profit comparable");
   const why = [
     [I.layers, "Defined structure", "Five categories: operating, investing, financing, income taxes, discontinued operations. Two new required subtotals: operating profit, and profit before financing and income taxes.", "IFRS 18.47, 69"],
     [I.chart, "Disciplined MPMs", "Company-specific measures used publicly are explained, reconciled and tax-effected in one note inside the financial statements.", "IFRS 18.117, 122–123"],
@@ -157,7 +157,7 @@ function card(slide, x, y, w, h, fill, name) {
   ], { x: 0.85, y: 5.6, w: 11.6, h: 0.85, fontSize: 15, valign: "middle", isTextBox: true, margin: 0 });
   source(s, "IFRS 18.41, 47, 69, 83, 117, 122–123, B25–B26, C1, C8; IASB news release, 9 April 2024");
   s.addNotes(
-    "[About 1.5 minutes] Why is the IASB replacing IAS 1? IAS 1 told companies what to include but left the profit or loss statement largely unstructured. The IASB found that over 60 of 100 companies it looked at reported an operating profit, and they calculated it in at least nine different ways. " +
+    "[About 1 minute] Why is the IASB replacing IAS 1? IAS 1 told companies what to include but left the profit or loss statement largely unstructured. The IASB found that over 60 of 100 companies it looked at reported an operating profit, and they calculated it in at least nine different ways. " +
     "IFRS 18 responds in three ways. First, a defined structure: every item of income and expense goes into one of five categories, and two new subtotals are required, operating profit and profit before financing and income taxes. " +
     "Second, discipline over the measures companies choose themselves. The standard calls them management-defined performance measures. If we use them publicly, they must be explained, reconciled to an IFRS subtotal and tax-effected in a note in the financial statements. " +
     "Third, better grouping of information, including a note of key expenses by nature for companies like us that present expenses by function. " +
@@ -225,7 +225,7 @@ function card(slide, x, y, w, h, fill, name) {
   );
 
   // ================= 6. Structure
-  s = content("A. What is changing and when", "A  |  WHAT IS CHANGING AND WHEN", "Every Saher income and expense line now has a defined category");
+  s = content("A. What is changing and when", "A  |  WHAT IS CHANGING AND WHEN", "Every Saher income and expense line gets a category");
   const cats = [
     ["Operating", "Revenue, cost of sales, distribution, admin, scrap sales, vehicle disposal gains, WPPF/WWF, FX on supplier payable", HEX.green, "= Operating profit 1,665"],
     ["Investing", "Bank and T-bill profit 140, dividends 40, share of associate 75", HEX.sage, "= Profit before financing and income taxes 1,920"],
@@ -242,7 +242,7 @@ function card(slide, x, y, w, h, fill, name) {
   });
   source(s, "IFRS 18.47, 52–53, 59–61, 67, 69–72, B48, B54(c), B65; FY2026 case figures");
   s.addNotes(
-    "[About 1.5 minutes] Here is how our own lines fall into the categories. Saher does not invest in assets or lend to customers as a main business activity, so the general rules apply. " +
+    "[About 1 minute] Here is how our own lines fall into the categories. Saher does not invest in assets or lend to customers as a main business activity, so the general rules apply. " +
     "Operating is the residual: revenue, cost of sales, distribution and admin costs, and also scrap sales and the gain on selling delivery vehicles, because vehicles are used in the business rather than held for a return. WPPF and WWF stay in operating because they are not income taxes under IAS 12. The exchange loss on the foreign supplier payable follows the payable into operating. " +
     "Investing takes profit on bank deposits and T-bills, dividends on listed shares and our share of the logistics associate. " +
     "Financing takes interest on the running finance and term loan, and also interest on lease liabilities, which the standard explicitly puts there. " +
@@ -251,7 +251,7 @@ function card(slide, x, y, w, h, fill, name) {
 
   // ================= 7. Restated P&L
   pres.addSection({ title: "B. Impact on Saher's results" });
-  s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "Restated FY2026: operating profit falls by 180; profit is unchanged");
+  s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "Restated FY2026: operating profit −180, profit unchanged");
   const hdr = (t, al) => ({ text: t, options: { bold: true, color: "FFFFFF", fill: { color: HEX.green }, align: al || "right" } });
   const row = (a, b, c, d, bold) => [a, b, c, d].map((t, i) => ({ text: t, options: { bold: !!bold, align: i === 0 ? "left" : "right", fill: { color: bold ? HEX.light : "FFFFFF" } } }));
   const rows = [
@@ -280,7 +280,7 @@ function card(slide, x, y, w, h, fill, name) {
   );
 
   // ================= 8. OP and EBITDA chart
-  s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "Operating profit and EBITDA both fall by 180 on the IFRS 18 basis");
+  s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "Operating profit and EBITDA both fall by 180");
   s.addChart(pres.charts.BAR, [
     { name: "Today (IAS 1)", labels: ["Operating profit", "EBITDA"], values: [1845, 2145] },
     { name: "IFRS 18 basis", labels: ["Operating profit", "EBITDA"], values: [1665, 1965] },
@@ -314,7 +314,7 @@ function card(slide, x, y, w, h, fill, name) {
   );
 
   // ================= 9. Covenant
-  s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "We stay compliant with the loan covenant, but headroom falls by about a third");
+  s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "Covenant still met, but headroom falls by about a third");
   const cov = [
     ["5.23x → 4.79x", "Cover: EBITDA ÷ finance costs (410). Minimum 4.0x."],
     ["505 → 325", "Headroom: EBITDA could fall by 23.5% today, 16.5% on the IFRS 18 basis."],
@@ -344,7 +344,7 @@ function card(slide, x, y, w, h, fill, name) {
   );
 
   // ================= 10. MPMs
-  s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "Our investor measures come inside the audited financial statements");
+  s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "Investor measures move inside the financial statements");
   card(s, 0.6, 1.75, 5.95, 3.55, C.background2, "EBITDA card");
   circleIcon(s, I.chart, 0.85, 1.95, 0.8, HEX.green);
   s.addText("EBITDA (IFRS 18 basis)", { x: 1.8, y: 2.05, w: 4.6, h: 0.6, fontFace: "Cambria", fontSize: 20, bold: true, color: C.text2, valign: "middle", isTextBox: true, margin: 0 });
@@ -367,7 +367,7 @@ function card(slide, x, y, w, h, fill, name) {
   );
 
   // ================= 11. Cash flow
-  s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "Cash flow: operating cash flow rises by 220 with no change in cash");
+  s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "Operating cash flow rises by 220; cash is unchanged");
   s.addChart(pres.charts.BAR, [
     { name: "Change", labels: ["Operating", "Investing", "Financing", "Net cash"], values: [220, 175, -395, 0] },
   ], {
@@ -424,13 +424,13 @@ function card(slide, x, y, w, h, fill, name) {
 
   // ================= 13. Decisions
   pres.addSection({ title: "C. Decisions required" });
-  s = content("C. Decisions required", "C  |  DECISIONS REQUIRED FROM THE AUDIT COMMITTEE", "Five decisions requested today");
+  s = content("C. Decisions required", "C  |  DECISIONS REQUIRED FROM THE AUDIT COMMITTEE", "Five decisions for the Committee");
   const dec = [
-    ["1", "Endorse adoption on the mandatory date", "First IFRS 18 annual report: year ending 30 June 2028. No early adoption.", "Today"],
-    ["2", "Endorse the IFRS 18 definition of EBITDA", "Operating profit before D&A and IAS 36 impairments; bridge 2,145 → 1,965 at the April 2027 investor briefing.", "Today"],
-    ["3", "Support an early approach to the lender", "Seek an IFRS 18-basis covenant with a reset multiple; frozen GAAP as fallback. Headroom on both bases reported monthly until agreed.", "Letter by 31 Mar 2027"],
-    ["4", "Approve the classification policy paper", "WPPF/WWF, scrap sales, T-bills, labels; agreed with the external auditor first.", "Agree with auditor by 31 Mar 2027; Committee approval at the next meeting"],
-    ["5", "Set MPM oversight", "Committee reviews the MPM note and investor-material tie-out each quarter; receives the CFO's decision on Adjusted PAT; agrees auditor scope for the transition.", "Adjusted PAT decision by 30 Jun 2027"],
+    ["1", "Endorse: adopt on the mandatory date", "First IFRS 18 annual report: year ending 30 June 2028. No early adoption.", "This meeting"],
+    ["2", "Endorse: EBITDA on the IFRS 18 basis", "Operating profit before D&A and IAS 36 impairments; bridge 2,145 → 1,965 at the April 2027 investor briefing.", "This meeting"],
+    ["3", "Support: early approach to the lender", "Seek an IFRS 18-basis covenant with a reset multiple; frozen GAAP as fallback. Headroom on both bases reported monthly until agreed.", "This meeting; letter by 31 Mar 2027"],
+    ["4", "Approve: classification policy paper", "WPPF/WWF, scrap sales, T-bills, labels; agreed with the external auditor by 31 Mar 2027.", "Next meeting (Q4 FY2027)"],
+    ["5", "Agree: MPM oversight arrangements", "Committee reviews the MPM note and investor-material tie-out each quarter; receives the CFO's Adjusted PAT decision; agrees auditor scope for the transition.", "This meeting; Adjusted PAT by 30 Jun 2027"],
   ];
   const tr = [[
     { text: "#", options: { bold: true, color: "FFFFFF", fill: { color: HEX.green }, align: "center" } },
@@ -447,12 +447,12 @@ function card(slide, x, y, w, h, fill, name) {
   s.addTable(tr, { x: 0.6, y: 1.65, w: 12.1, colW: [0.6, 3.4, 5.6, 2.5], fontSize: 14, fontFace: "Calibri", color: "1B2B26", valign: "middle", border: { type: "solid", pt: 0.5, color: "D0D7D3" }, rowH: [0.4, 0.85, 0.85, 0.95, 0.85, 1.05], objectName: "Decisions table" });
   source(s, "CFO paper §9, recommendations 1, 3, 4, 2, 5 and 8; manual §2.2 and §10");
   s.addNotes(
-    "[About 3 minutes] These are the five decisions we are asking for. " +
+    "[About 2.5 minutes] These are the five decisions. Three we ask you to take at this meeting, one comes back at the next meeting, and one sets up ongoing oversight. " +
     "One: endorse adopting IFRS 18 on the mandatory date, so our first IFRS 18 annual report is for the year ending 30 June 2028, with no early adoption. " +
     "Two: endorse redefining EBITDA on the IFRS 18 basis, operating profit before depreciation, amortisation and impairments, and presenting the bridge from 2,145 to 1,965 at the April 2027 briefing. " +
     "Three: support management in approaching the lender now. Our preferred outcome is a covenant defined on the IFRS 18 basis with the multiple reset; frozen GAAP is the fallback. Until it is agreed, treasury will report headroom on both bases every month. " +
     "Four: approve the classification policy paper, covering WPPF and WWF, scrap sales, T-bills and labels. We will agree it with the auditor by 31 March and bring it to the next meeting. " +
-    "Five: set oversight of management-defined performance measures. We propose that the Committee reviews the MPM note and the tie-out to investor materials every quarter, receives the CFO's decision on Adjusted profit after tax by 30 June, and agrees the auditor's scope for the transition. " +
+    "Five: agree how the Committee will oversee management-defined performance measures. We propose that the Committee reviews the MPM note and the tie-out to investor materials every quarter, receives the CFO's decision on Adjusted profit after tax by 30 June, and agrees the auditor's scope for the transition. " +
     "Are there questions before I move to risks?"
   );
 
@@ -480,7 +480,7 @@ function card(slide, x, y, w, h, fill, name) {
   s.addTable(rt, { x: 0.6, y: 1.65, w: 12.1, colW: [4.6, 1.3, 6.2], fontSize: 14, fontFace: "Calibri", color: "1B2B26", valign: "middle", border: { type: "solid", pt: 0.5, color: "D0D7D3" }, rowH: [0.4, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72], objectName: "Risk table" });
   source(s, "CFO paper §§4, 8–9; manual §§2, 9–10. Ratings are management's assessment");
   s.addNotes(
-    "[About 1.5 minutes] We rate two risks as high. The first is data: FY2027 is already running, and if we do not tag accounts and separate interest and dividend cash flows by the end of February, we will be rebuilding the comparative from estimates. The second is the covenant: headroom shrinks and definitions are uncertain, so we want the lender engaged by the end of March. " +
+    "[About 1 minute] We rate two risks as high. The first is data: FY2027 is already running, and if we do not tag accounts and separate interest and dividend cash flows by the end of February, we will be rebuilding the comparative from estimates. The second is the covenant: headroom shrinks and definitions are uncertain, so we want the lender engaged by the end of March. " +
     "Four risks are medium. The first-year quarterly reconciliations are new and on a tight deadline, so we will dry-run the first two quarters of FY2027 by mid-April. Investors may be confused when the EBITDA series breaks, so we will brief them early. MPM numbers now fall inside audit scope, so a single tie-out control and your quarterly review matter. And we could disagree with the auditor on judgements such as WPPF and WWF, which the policy paper is designed to settle early. " +
     "These ratings are management's assessment; we welcome the Committee's challenge."
   );
@@ -507,7 +507,7 @@ function card(slide, x, y, w, h, fill, name) {
   });
   source(s, "Manual §2.2 work plan and §10 checklist; CFO paper §9");
   s.addNotes(
-    "[About 1.5 minutes] To close, the plan in eight steps. In January, the CFO decisions and today's briefing. In February, every ledger account tagged with its category, and separate cash-book codes for interest and dividends. In March, the policy paper agreed with the auditor and the letter to the lender. " +
+    "[About 1 minute] To close, the plan in eight steps. In January, the CFO decisions and today's briefing. In February, every ledger account tagged with its category, and separate cash-book codes for interest and dividends. In March, the policy paper agreed with the auditor and the letter to the lender. " +
     "In April, the EBITDA bridge at the investor briefing and dry runs of the first two FY2027 quarters. By June, staff trained and a decision on Adjusted profit after tax. " +
     "In September 2027, we bring the restated FY2027 and the format of the first IFRS 18 quarterly report back to this Committee. Then in October 2027 we publish Q1 FY2028, our first IFRS 18 report, and the first IFRS 18 annual report follows for the year ending 30 June 2028. " +
     "Thank you. I am happy to take questions."
@@ -515,15 +515,15 @@ function card(slide, x, y, w, h, fill, name) {
 
   // ================= 16. Sources
   s = content("D. Key risks and next steps", "SOURCES AND LIMITATIONS", "Sources used, and what we could not verify");
-  card(s, 0.6, 1.7, 6.0, 4.8, C.background2, "Sources card");
+  card(s, 0.6, 1.7, 6.0, 3.6, C.background2, "Sources card");
   s.addText([
     { text: "Primary sources", options: { bold: true, fontFace: "Cambria", fontSize: 18, color: C.text2, breakLine: true } },
     { text: "IFRS 18 (IASB, April 2024), incl. Appendix C and amendments to IAS 7 and IAS 34; text read in Commission Regulation (EU) 2026/338", options: { bullet: true, breakLine: true } },
     { text: "SECP S.R.O. 2444(I)/2025, 12 Dec 2025 (original)", options: { bullet: true, breakLine: true } },
     { text: "ICAP Reports of the Boards 2025, pp. 162–163", options: { bullet: true, breakLine: true } },
     { text: "IFRS Foundation Pakistan profile (2024); IASB news release, 9 Apr 2024", options: { bullet: true } },
-  ], { x: 0.85, y: 1.9, w: 5.5, h: 4.4, fontSize: 14, color: C.text1, valign: "top", paraSpaceAfter: 6, isTextBox: true, margin: 0 });
-  card(s, 6.8, 1.7, 5.9, 4.8, C.background2, "Limitations card");
+  ], { x: 0.85, y: 1.9, w: 5.5, h: 3.2, fontSize: 14, color: C.text1, valign: "top", paraSpaceAfter: 6, isTextBox: true, margin: 0 });
+  card(s, 6.8, 1.7, 5.9, 3.6, C.background2, "Limitations card");
   s.addText([
     { text: "Not verified", options: { bold: true, fontFace: "Cambria", fontSize: 18, color: C.text2, breakLine: true } },
     { text: "Loan agreement definitions and testing dates", options: { bullet: true, breakLine: true } },
@@ -531,7 +531,7 @@ function card(slide, x, y, w, h, fill, name) {
     { text: "Split of specified expenses by function line", options: { bullet: true, breakLine: true } },
     { text: "Whether SECP would accept early application", options: { bullet: true, breakLine: true } },
     { text: "ICAP and IASB pages read via a summarising tool", options: { bullet: true } },
-  ], { x: 7.05, y: 1.9, w: 5.4, h: 4.4, fontSize: 14, color: C.text1, valign: "top", paraSpaceAfter: 6, isTextBox: true, margin: 0 });
+  ], { x: 7.05, y: 1.9, w: 5.4, h: 3.2, fontSize: 14, color: C.text1, valign: "top", paraSpaceAfter: 6, isTextBox: true, margin: 0 });
   source(s, "Full reference lists: CFO paper and implementation manual");
   s.addNotes(
     "[Reference only; not presented] This slide records the sources behind the deck. IFRS 18 itself sits behind a subscription on the IFRS Foundation website, so the text was read paragraph by paragraph in the copy published in the EU Official Journal. The SECP notification was read in its original form. " +
