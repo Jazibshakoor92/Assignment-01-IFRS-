@@ -58,7 +58,7 @@ def body_text(md):
     md = re.sub(r"^---\n.*?\n---\n", "", md, flags=re.S)
     out, skip = [], False
     for line in md.splitlines():
-        if re.match(r"^#{1,3} (References|Items Claude could not verify|Glossary)", line):
+        if re.match(r"^#{1,3} (References|Items Claude could not verify)", line):
             skip = True
             continue
         if skip and re.match(r"^#{1,2} ", line):

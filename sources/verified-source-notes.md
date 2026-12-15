@@ -24,6 +24,7 @@ This file records what was checked, where, and how. All three deliverables cite 
 | 43 | Labels must faithfully represent the item. |
 | 47 | Income and expenses in profit or loss are classified into five categories: operating, investing, financing, income taxes, discontinued operations. |
 | 49 | An entity assesses whether it has a specified main business activity (investing in assets, or providing financing to customers). |
+| 51 | An entity with a specified main business activity discloses that fact, and changes in the outcome of the assessment and their effects. |
 | 52 | Operating category is the residual: everything not in the other four categories. |
 | 53 | Investing category (absent a specified main business activity): income and expenses from (a) associates, joint ventures and unconsolidated subsidiaries, (b) cash and cash equivalents, (c) other assets that generate a return individually and largely independently of other resources. |
 | 54 | Which amounts from those assets go to investing: income generated, measurement gains/losses including on derecognition, incremental acquisition/disposal costs. |
@@ -31,27 +32,36 @@ This file records what was checked, where, and how. All three deliverables cite 
 | 60 | For 59(a) liabilities: income and expenses from initial and subsequent measurement, and incremental issue/extinguishment costs, go to financing. |
 | 61 | For 59(b) liabilities: interest income and expenses, and effects of changes in interest rates, go to financing (where identified for other IFRS purposes). |
 | 67 | Income taxes category: tax expense or income within the scope of IAS 12 included in profit or loss. |
+| 68 | Discontinued operations category: income and expenses from discontinued operations (IFRS 5). |
 | 69 | Required totals/subtotals: (a) operating profit or loss; (b) profit or loss before financing and income taxes; (c) profit or loss. |
 | 70 | Operating profit or loss = all income and expenses in the operating category. |
 | 71 | Profit or loss before financing and income taxes = operating profit or loss + investing category. |
 | 72 | Profit or loss is the total of income less expenses: all categories. |
+| 73–74 | An entity that classifies financing-to-customers liability income/expenses in operating under 65(a)(ii) does not present the 69(b) subtotal, but considers an alternative subtotal (Saher: not applicable). |
 | 75 | Required line items, including (a)(iii) share of profit or loss of equity-accounted associates and joint ventures, (a)(iv) income tax, and (b)(i) interest revenue calculated using the effective interest method. |
 | 78 | Operating expenses presented by nature, by function, or both, to give the most useful structured summary. |
+| 79 | Each line item comprises operating expenses aggregated on the basis of only one characteristic (nature or function). |
+| 80 | Nature classification: expenses by the economic resource consumed (raw materials, employee benefits, depreciation, amortisation). |
+| 81 | Function classification: expenses allocated to the activity they relate to, e.g. cost of sales. |
 | 82 | If function line items are presented: (a) separate cost of sales line item including IAS 2.38 inventory expense; (b) qualitative description of the nature of expenses in each function line item. |
 | 83 | If function line items are presented: single note with totals for (i) depreciation, (ii) amortisation, (iii) employee benefits, (iv) impairment losses and reversals (IAS 36), (v) inventory write-downs and reversals; and, for each, the amount in each operating line item and a list of other line items that also include amounts. |
 | 117 | Definition of a management-defined performance measure (MPM): a subtotal of income and expenses used in public communications outside the financial statements, communicating management's view of an aspect of whole-entity performance, and not listed in para 118 or required by IFRS. |
 | 118 | Subtotals that are **not** MPMs, including (a) gross profit, (b) operating profit or loss before depreciation, amortisation and impairments within the scope of IAS 36, (e) profit or loss before income taxes. |
 | 119–120 | Rebuttable presumption that a subtotal used in public communications communicates management's view; rebuttal needs reasonable and supportable information. |
+| 121 | Objective of MPM disclosures: help users understand the aspect of performance communicated and how the MPM compares with IFRS-defined measures. |
 | 122 | All MPMs disclosed in a single note, with a statement that they give management's view and may not be comparable with similarly labelled measures of other entities. |
 | 123 | For each MPM: description and why useful; how calculated; reconciliation to the most directly comparable para 118 subtotal or IFRS total/subtotal; income tax effect and non-controlling interest effect of each reconciling item; how the tax effect was determined. |
 | 124 | Changes to, additions or cessations of MPMs: explanation, reasons, restated comparatives unless impracticable. |
 | B25–B26 | "Other" is used only when no more informative label can be found; if used, label as precisely as possible (e.g. "other operating expenses") and explain large residual amounts. |
 | B42 | Operating category includes volatile and non-recurring items not classified elsewhere. |
 | B46 | Assets generating an independent return typically include debt or equity investments and investment property. |
+| B47 | Income and expenses from such assets typically include interest, dividends, rental income, depreciation, impairments, fair value changes and derecognition gains and losses. |
 | B48 | Property, plant and equipment and operating receivables do not generate an independent return. |
 | B51–B52 | Loans and similar debt are liabilities from transactions involving only the raising of finance; interest on them goes to financing. |
 | B53(c), B54(c) | Lease liabilities are 59(b) liabilities; interest expense on lease liabilities is classified in financing. |
 | B65 | Foreign exchange differences go to the same category as the income and expenses of the item that gave rise to them. |
+| B66 | Examples: FX on an operating receivable goes to operating; FX on a borrowing goes to financing. |
+| B84 | Amounts in the para 83 note need not equal the expense for the period; if they include capitalised amounts, explain that and identify the assets. |
 | B141 | Tax effect of MPM reconciling items: statutory rate, reasonable pro-rata allocation, or another more appropriate method. |
 | C1 | Effective for annual reporting periods beginning on or after 1 January 2027; earlier application permitted, with disclosure. |
 | C2 | Retrospective application under IAS 8 (without IAS 8.28(f) quantitative information). |
@@ -66,6 +76,8 @@ This file records what was checked, where, and how. All three deliverables cite 
 
 | Para | Requirement (paraphrase) |
 |---|---|
+| 14 | Operating cash flow examples; the sale of an item of plant gives rise to investing cash flows. |
+| 16 | Investing cash flow examples, including (b) receipts from sales of PPE and (i) interest and dividends received as described in 34A–34D. |
 | 18(b) | Indirect method starts from **operating profit or loss** and adjusts for non-cash items, accruals/deferrals, operating-category items whose cash flows are investing/financing, and operating cash flows whose income/expense is outside the operating category. |
 | 20 | Examples of the indirect-method adjustments (working capital, non-cash items, income tax under para 35). |
 | 31 | Interest and dividends received and paid are presented separately and classified consistently, applying paras 32, 33A and 34A–34D. |
@@ -79,6 +91,7 @@ This file records what was checked, where, and how. All three deliverables cite 
 
 | Para | Requirement (paraphrase) |
 |---|---|
+| IAS 34.10 | Referred to in IFRS 18.C4: the normal rule on headings and subtotals in condensed interim statements, overridden in the first IFRS 18 year. |
 | IAS 34.16A(m) | Interim reports include the MPM disclosures required by IFRS 18 paras 121–125. |
 | IAS 33.74F | IFRS 18 amendments to IAS 33 apply when the entity applies IFRS 18. |
 | IAS 33.73B–73C | Additional per-share amounts are allowed only in the notes and only using a para 69/86/118 total or subtotal or an MPM as numerator; MPM numerators need IFRS 18 paras 121–125 disclosures. |
