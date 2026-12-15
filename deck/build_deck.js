@@ -329,12 +329,12 @@ function card(slide, x, y, w, h, fill, name) {
   card(s, 0.6, 4.3, 5.95, 2.2, C.text2, "Preferred option");
   s.addText([
     { text: "Preferred: amend the definition", options: { bold: true, color: C.accent2, fontSize: 17, breakLine: true } },
-    { text: "Define covenant EBITDA on the IFRS 18 basis with a reset multiple (about 3.66x is equivalent on FY2026 figures). One set of numbers.", options: { color: C.background1, fontSize: 15 } },
+    { text: "Define covenant EBITDA on the IFRS 18 basis with a reset multiple (about 3.66x is equivalent on FY2026 figures). One set of numbers for the bank, investors and the accounts.", options: { color: C.background1, fontSize: 17 } },
   ], { x: 0.85, y: 4.4, w: 5.5, h: 2.0, valign: "top", isTextBox: true, margin: 0 });
   card(s, 6.75, 4.3, 5.95, 2.2, C.background2, "Fallback option");
   s.addText([
     { text: "Fallback: frozen GAAP", options: { bold: true, color: C.text2, fontSize: 17, breakLine: true } },
-    { text: "Ratio unchanged, but we produce an IAS 1-basis EBITDA for the bank indefinitely. Testing dates and definitions come from the agreement, which we are reviewing.", options: { color: C.text1, fontSize: 15 } },
+    { text: "Ratio unchanged, but we produce an IAS 1-basis EBITDA for the bank indefinitely. Testing dates and definitions come from the agreement, which we are reviewing.", options: { color: C.text1, fontSize: 17 } },
   ], { x: 7.0, y: 4.4, w: 5.5, h: 2.0, valign: "top", isTextBox: true, margin: 0 });
   source(s, "Case facts (covenant ≥ 4x); FY2026 figures; calculations in CFO paper §8.3 and template 'Covenant' sheet");
   s.addNotes(
@@ -345,19 +345,19 @@ function card(slide, x, y, w, h, fill, name) {
 
   // ================= 10. MPMs
   s = content("B. Impact on Saher's results", "B  |  IMPACT ON SAHER'S RESULTS", "Investor measures move inside the financial statements");
-  card(s, 0.6, 1.75, 5.95, 3.55, C.background2, "EBITDA card");
+  card(s, 0.6, 1.75, 5.95, 3.45, C.background2, "EBITDA card");
   circleIcon(s, I.chart, 0.85, 1.95, 0.8, HEX.green);
   s.addText("EBITDA (IFRS 18 basis)", { x: 1.8, y: 2.05, w: 4.6, h: 0.6, fontFace: "Cambria", fontSize: 20, bold: true, color: C.text2, valign: "middle", isTextBox: true, margin: 0 });
-  s.addText("Not an MPM if defined as operating profit before depreciation, amortisation and IAS 36 impairments. The definition must add back impairments in any year they arise, or it stops qualifying.", { x: 0.85, y: 2.95, w: 5.5, h: 2.2, fontSize: 15, color: C.text1, valign: "top", isTextBox: true, margin: 0 });
-  card(s, 6.75, 1.75, 5.95, 3.55, C.background2, "Adjusted PAT card");
+  s.addText("Not an MPM if defined as operating profit before depreciation, amortisation and IAS 36 impairments. The definition must add back impairments in any year they arise, or it stops qualifying.", { x: 0.85, y: 2.95, w: 5.5, h: 2.1, fontSize: 17, color: C.text1, valign: "top", isTextBox: true, margin: 0 });
+  card(s, 6.75, 1.75, 5.95, 3.45, C.background2, "Adjusted PAT card");
   circleIcon(s, I.file, 7.0, 1.95, 0.8, HEX.amber);
   s.addText("Adjusted profit after tax: 1,038.7", { x: 7.95, y: 2.05, w: 4.6, h: 0.6, fontFace: "Cambria", fontSize: 20, bold: true, color: C.text2, valign: "middle", isTextBox: true, margin: 0 });
-  s.addText("An MPM: note with purpose, calculation, reconciliation to profit (1,060 − 30 + 8.7 tax at an assumed 29%). Vehicle disposals recur every year, so the label must not mislead. Default recommendation: stop publishing it.", { x: 7.0, y: 2.95, w: 5.5, h: 2.2, fontSize: 15, color: C.text1, valign: "top", isTextBox: true, margin: 0 });
-  card(s, 0.6, 5.5, 12.1, 1.0, C.text2, "Assurance banner");
+  s.addText("An MPM: note with purpose, calculation, reconciliation to profit (1,060 − 30 + 8.7 tax at an assumed 29%). Vehicle disposals recur every year, so the label must not mislead. Default recommendation: stop publishing it.", { x: 7.0, y: 2.95, w: 5.5, h: 2.1, fontSize: 17, color: C.text1, valign: "top", isTextBox: true, margin: 0 });
+  card(s, 0.6, 5.4, 12.1, 1.1, C.text2, "Assurance banner");
   s.addText([
     { text: "Oversight point: ", options: { bold: true, color: C.accent2 } },
     { text: "any subtotal used in briefings is presumed to be an MPM. MPM notes sit in the annual statements and every quarterly report, so they fall within audit and review scope.", options: { color: C.background1 } },
-  ], { x: 0.85, y: 5.55, w: 11.6, h: 0.9, fontSize: 15, valign: "middle", isTextBox: true, margin: 0 });
+  ], { x: 0.85, y: 5.45, w: 11.6, h: 1.0, fontSize: 16, valign: "middle", isTextBox: true, margin: 0 });
   source(s, "IFRS 18.117–120, 122–124, 118(b), B141; IAS 34.16A(m)");
   s.addNotes(
     "[About 1.5 minutes] This is the change most relevant to the Committee's oversight role. A management-defined performance measure is a subtotal we use in public, outside the financial statements, to show management's view of performance. If we use a subtotal in investor briefings, it is presumed to be one. " +
@@ -522,7 +522,7 @@ function card(slide, x, y, w, h, fill, name) {
     { text: "SECP S.R.O. 2444(I)/2025, 12 Dec 2025 (original)", options: { bullet: true, breakLine: true } },
     { text: "ICAP Reports of the Boards 2025, pp. 162–163", options: { bullet: true, breakLine: true } },
     { text: "IFRS Foundation Pakistan profile (2024); IASB news release, 9 Apr 2024", options: { bullet: true } },
-  ], { x: 0.85, y: 1.9, w: 5.5, h: 3.2, fontSize: 14, color: C.text1, valign: "top", paraSpaceAfter: 6, isTextBox: true, margin: 0 });
+  ], { x: 0.85, y: 1.9, w: 5.5, h: 3.2, fontSize: 15, color: C.text1, valign: "top", paraSpaceAfter: 6, isTextBox: true, margin: 0 });
   card(s, 6.8, 1.7, 5.9, 3.6, C.background2, "Limitations card");
   s.addText([
     { text: "Not verified", options: { bold: true, fontFace: "Cambria", fontSize: 18, color: C.text2, breakLine: true } },
@@ -531,7 +531,12 @@ function card(slide, x, y, w, h, fill, name) {
     { text: "Split of specified expenses by function line", options: { bullet: true, breakLine: true } },
     { text: "Whether SECP would accept early application", options: { bullet: true, breakLine: true } },
     { text: "ICAP and IASB pages read via a summarising tool", options: { bullet: true } },
-  ], { x: 7.05, y: 1.9, w: 5.4, h: 3.2, fontSize: 14, color: C.text1, valign: "top", paraSpaceAfter: 6, isTextBox: true, margin: 0 });
+  ], { x: 7.05, y: 1.9, w: 5.4, h: 3.2, fontSize: 15, color: C.text1, valign: "top", paraSpaceAfter: 6, isTextBox: true, margin: 0 });
+  card(s, 0.6, 5.5, 12.1, 1.0, C.text2, "Method banner");
+  s.addText([
+    { text: "Method: ", options: { bold: true, color: C.accent2 } },
+    { text: "every paragraph cited in this deck was checked against the standard's text; figures agree with the CFO paper and implementation manual.", options: { color: C.background1 } },
+  ], { x: 0.85, y: 5.55, w: 11.6, h: 0.9, fontSize: 16, valign: "middle", isTextBox: true, margin: 0 });
   source(s, "Full reference lists: CFO paper and implementation manual");
   s.addNotes(
     "[Reference only; not presented] This slide records the sources behind the deck. IFRS 18 itself sits behind a subscription on the IFRS Foundation website, so the text was read paragraph by paragraph in the copy published in the EU Official Journal. The SECP notification was read in its original form. " +
