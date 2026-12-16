@@ -11,6 +11,8 @@ Three deliverables on the move from IAS 1 to IFRS 18, built around Saher Distrib
 | `deck/` | Audit Committee deck build script and .pptx |
 | `grading/` | Grading and improvement record for each round |
 | `final/` | Final .docx and .pptx files |
+| `chat/` | Project chat record as PDF |
+| `repository/` | `Assignment-01_IFRS18_GitHub_Repository.pdf`: one-document guide to this repository (link, contents, grading record, PRs, commit history) |
 
 ## Final deliverables
 
