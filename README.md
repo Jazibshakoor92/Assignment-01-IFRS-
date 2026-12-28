@@ -18,6 +18,7 @@ Three deliverables on the move from IAS 1 to IFRS 18, built around Saher Distrib
 - `final/Saher_IFRS18_Implementation_Manual.docx` — finance-team manual (3,722 body words)
 - `final/Saher_IFRS18_Template.xlsx` — restatement template (formula-driven, built-in checks)
 - `final/Saher_IFRS18_Audit_Committee.pptx` — 16-slide Audit Committee deck with speaker notes
+- `final/MEL FS- 2026 (IFRS 18).xlsx` — Master Enterprises (Private) Limited, 2026 financial statements: pro forma IFRS 18 statements and IAS 1 to IFRS 18 reconciliation (separate from the Saher case)
 
 Independent review: `grading/independent-review-round-1.md`, `grading/independent-review-round-2.md`.
 
